@@ -1,0 +1,1381 @@
+{
+  "id": "从零到一构建llm-mpaiy763",
+  "title": "从零到一构建大语言模型：代码驱动的LLM实战课",
+  "topic": "从零到一构建LLM",
+  "audience": "有一定基础的入门开发者",
+  "audienceKey": "dev-junior",
+  "studentProfile": "人工智能大三学生，有深度学习和pytorch基础",
+  "level": "入门 → 进阶",
+  "duration": "约 12 小时（12 课时，每课时约 60 分钟）",
+  "style": "实战驱动 · 代码优先",
+  "styleKey": "hands-on",
+  "lessons": 12,
+  "cover": "从",
+  "status": "PPT 生成中",
+  "githubRepo": "",
+  "slideImageSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "imageProvider": "openai-image2",
+  "completed": [
+    "outline",
+    "knowledge",
+    "syllabus",
+    "lesson",
+    "slides",
+    "video",
+    "coursevideo"
+  ],
+  "step": "publish",
+  "progress": 0.875,
+  "outline": "<think>这是一个关于设计LLM（大型语言模型）课程的请求。用户明确要求产出高层课程大纲，包含五个特定小节，且要求400-800字、使用中文、不要展开到具体知识点、不要第几节课讲什么。\n\n根据Style Guidance的要求：\n- 必须使用中文输出\n- 仅输出markdown正文，不含JSON、代码块标记、解释等\n- 用##分节，不要写一级标题\n- 篇幅400-800字\n- 每个小节要实质性和有价值\n- 语气正式但可读\n- 要有具体专业的表达\n\n让我构思这份课程大纲：\n\n## 课程定位\n这门课是从零到一构建LLM，实战驱动，代码优先。解决的是入门开发者缺乏系统性构建大型语言模型经验的问题。\n\n## 面向学生\n人工智能大三学生，有深度学习和PyTorch基础。学完后的收获是能够从理论到代码完整理解并构建一个可运行的LLM系统。\n\n## 课程目标\n需要3-5条可衡量的目标：\n1. 能够理解Transformer架构的核心原理与实现细节\n2. 能够从零实现数据预处理、tokenization、训练流程\n3. 能够构建并优化一个完整的小型LLM模型\n4. 能够使用开源预训练模型进行微调与应用部署\n\n\n5. 理解LLM训练中的关键技术挑战与解决方案\n\n## 模块规划\n分模块但不是逐课目录：\n- 基础模块：Transformer架构与注意力机制\n- 数据模块：数据处理、tokenization、数据集构建\n- 模型模块：从零构建LLM模型架构\n- 训练模块：分布式训练策略与优化技巧\n- 应用模块：预训练模型微调与部署实践\n\n## 预期成果\n学完后学生能独立完成一个小型LLM的构建、训练和部署，具备完整的人工智能开发能力。\n\n现在需要按照这个框架展开完整的课程大纲，确保每个模块都有足够的内容深度，同时保持整体在800字左右。</think>\n\n## 课程定位\n\n本课程以「从零到一」为核心理念，带领学生从理论走向实践，系统掌握构建大型语言模型（LLM）的完整技术栈。课程摒弃纯理论灌输，所有知识点均通过代码实现落地，学生将在实操中理解LLM的本质，而非停留在概念层面。\n\n## 面向学生\n\n本课程面向人工智能方向的大三学生，要求具备深度学习基础与PyTorch框架使用经验。学生应熟悉神经网络反向传播原理、了解Transformer架构的基本概念（如Self-Attention），并具备阅读研究论文的能力。\n\n学完本课程后，学生将获得构建完整LLM系统的实战经验，能够将书本上的Transformer理论转化为可运行的代码，并具备独立设计、训练、优化语言模型的能力，为未来深入LLM研究或工业应用奠定坚实基础。\n\n## 课程目标\n\n1. **实现Transformer核心组件**：从零编码实现Multi-Head Attention、FFN、Positional Encoding等关键模块，不依赖任何高级封装库。\n\n2. **构建完整语言模型**：设计并实现完整的LLM架构，包括词嵌入、因果语言建模、KV-Cache等核心机制。\n\n3. **掌握数据工程能力**：从原始语料出发，独立完成数据清洗、tokenization、数据加载的全流程。\n\n4. **完成模型预训练**：在小型数据集上完成完整的预训练流程，包括loss监控、梯度裁剪、学习率调度等关键训练技巧。\n\n5. **实现推理与部署**：构建高效推理pipeline，支持贪心解码与采样策略，完成轻量化模型部署。\n\n## 模块规划\n\n**模块一：LLM基础与数据工程**\n从语言模型的历史演进出发，建立LLM的核心概念框架；重点突破数据处理瓶颈，包括数据清洗、tokenization方法选择、数据集构建与高效加载。\n\n**模块二：Transformer架构深度实现**\n从最底层的矩阵运算开始，逐层实现Attention机制、Multi-Head Attention、残差连接与Layer Normalization，让学生理解「为什么这样设计」。\n\n**模块三：语言模型核心机制**\n实现完整的LLM架构，包括因果掩码、词嵌入、LM Head、KV-Cache等，解析GPT系列模型的设计哲学与工程权衡。\n\n**模块四：模型预训练实战**\n从零启动模型训练，覆盖数据并行、混合精度训练、梯度累积、学习率调度等关键训练技术，解决「大模型怎么训」的问题。\n\n**模块五：推理优化与应用**\n实现推理引擎，支持多种解码策略；探索量化、剪枝等轻量化技术，理解「模型怎么用」的工程实践。\n\n## 预期成果\n\n课程结束时，每位学生将独立完成一个可运行的迷你LLM系统，包括：从头实现Transformer架构、完成小型语料库的预训练、实现带KV-Cache的高效推理。该模型应具备基本的文本补全能力，学生可进一步探索微调或扩展。这个完整走通的技术路径，将成为学生深入LLM研究的起点与底气。",
+  "knowledgePoints": [
+    {
+      "group": "LLM基础概念",
+      "points": [
+        {
+          "name": "语言模型定义与评估指标",
+          "desc": "理解语言模型概率定义，掌握困惑度（Perplexity）等核心评估指标",
+          "priority": "core"
+        },
+        {
+          "name": "神经语言模型基础",
+          "desc": "从N-gram模型到神经网络语言模型的演进，理解分布式表示与端到端学习",
+          "priority": "core"
+        },
+        {
+          "name": "自回归语言建模原理",
+          "desc": "理解自回归模型的条件概率分解与teacher forcing训练范式",
+          "priority": "core"
+        },
+        {
+          "name": "Transformer架构概述",
+          "desc": "理解Transformer的整体结构：编码器-解码器对比、纯解码器（GPT）架构特点",
+          "priority": "core"
+        },
+        {
+          "name": "LLM技术演进路线",
+          "desc": "梳理GPT系列、BERT、T5等模型的发展脉络，理解Scaling Laws与涌现现象",
+          "priority": "advanced"
+        }
+      ]
+    },
+    {
+      "group": "数据工程与文本处理",
+      "points": [
+        {
+          "name": "原始语料清洗与预处理",
+          "desc": "文本数据去重、格式标准化、噪声过滤等数据质量控制技术",
+          "priority": "core"
+        },
+        {
+          "name": "分词器（Tokenizer）原理",
+          "desc": "理解词级别、子词级别的分词策略及其对模型词汇表的影响",
+          "priority": "core"
+        },
+        {
+          "name": "Byte Pair Encoding (BPE)",
+          "desc": "BPE算法的训练过程与编码解码实现，是现代LLM分词器的基础",
+          "priority": "core"
+        },
+        {
+          "name": "WordPiece与SentencePiece",
+          "desc": "了解其他子词分词算法及其与BPE的差异与适用场景",
+          "priority": "advanced"
+        },
+        {
+          "name": "数据集构建与格式设计",
+          "desc": "训练数据的组织格式、数据质量评估与采样策略设计",
+          "priority": "core"
+        },
+        {
+          "name": "高效数据加载与预处理",
+          "desc": "使用PyTorch DataLoader实现大规模数据的高效加载与批处理",
+          "priority": "core"
+        }
+      ]
+    },
+    {
+      "group": "Transformer核心组件实现",
+      "points": [
+        {
+          "name": "Self-Attention机制",
+          "desc": "从Query-Key-Value角度理解自注意力的数学原理与计算流程",
+          "priority": "core"
+        },
+        {
+          "name": "Scaled Dot-Product Attention",
+          "desc": "理解为什么需要缩放因子以保证softmax梯度稳定性",
+          "priority": "core"
+        },
+        {
+          "name": "Multi-Head Attention实现",
+          "desc": "多头注意力的并行计算实现，理解多头与单头的表达能力差异",
+          "priority": "core"
+        },
+        {
+          "name": "因果掩码（Causal Mask）",
+          "desc": "在语言建模中实现下三角掩码，防止看到未来Token的信息泄露",
+          "priority": "core"
+        },
+        {
+          "name": "残差连接与跳跃连接",
+          "desc": "理解残差网络在Transformer中的作用与梯度流动优势",
+          "priority": "core"
+        },
+        {
+          "name": "Layer Normalization",
+          "desc": "掌握LayerNorm的归一化维度、均值方差计算方式及其与BatchNorm的区别",
+          "priority": "core"
+        },
+        {
+          "name": "前馈神经网络（FFN）",
+          "desc": "FFN层设计：升维-非线性-降维的SwiGLU等变体结构",
+          "priority": "core"
+        },
+        {
+          "name": "位置编码（Positional Encoding）",
+          "desc": "理解绝对位置编码与相对位置编码的设计动机与实现方式",
+          "priority": "core"
+        }
+      ]
+    },
+    {
+      "group": "LLM模型架构设计",
+      "points": [
+        {
+          "name": "词嵌入层（Embedding Layer）",
+          "desc": "从词ID到密集向量的映射层，理解权重共享在输入输出之间的应用",
+          "priority": "core"
+        },
+        {
+          "name": "语言模型头（LM Head）",
+          "desc": "将隐状态映射到词汇表概率分布的输出层，通常与输入嵌入权重绑定",
+          "priority": "core"
+        },
+        {
+          "name": "因果语言建模损失计算",
+          "desc": "实现next token prediction的交叉熵损失，忽略padding位置",
+          "priority": "core"
+        },
+        {
+          "name": "KV-Cache机制",
+          "desc": "在自回归推理时缓存已计算的Key-Value对，大幅加速生成过程",
+          "priority": "core"
+        },
+        {
+          "name": "Rotary Position Embedding (RoPE)",
+          "desc": "旋转位置编码的实现原理及其在长文本建模中的优势",
+          "priority": "advanced"
+        },
+        {
+          "name": "Grouped Query Attention (GQA)",
+          "desc": "分组查询注意力，通过减少Key-Value头数降低推理计算量",
+          "priority": "advanced"
+        },
+        {
+          "name": "模型参数初始化策略",
+          "desc": "理解GPT风格的初始化方法：残差分支权重缩放、偏置置零等",
+          "priority": "advanced"
+        }
+      ]
+    },
+    {
+      "group": "模型预训练技术",
+      "points": [
+        {
+          "name": "预训练数据配比与采样",
+          "desc": "多源数据混合比例设计，课程学习（Curriculum Learning）策略",
+          "priority": "advanced"
+        },
+        {
+          "name": "学习率调度策略",
+          "desc": "Warmup-Cosine调度器的实现，理解预训练中学习率曲线的设计原理",
+          "priority": "core"
+        },
+        {
+          "name": "梯度裁剪（Gradient Clipping）",
+          "desc": "防止梯度爆炸的阈值设置与实现方式",
+          "priority": "core"
+        },
+        {
+          "name": "梯度累积（Gradient Accumulation）",
+          "desc": "通过累积多个小批量梯度模拟大批量训练的技术",
+          "priority": "core"
+        },
+        {
+          "name": "混合精度训练（Mixed Precision）",
+          "desc": "使用FP16/BF16与FP32混合精度加速训练并节省显存",
+          "priority": "core"
+        },
+        {
+          "name": "优化器选择与配置",
+          "desc": "AdamW的特性理解、权重衰减分离、epsilon参数配置",
+          "priority": "core"
+        },
+        {
+          "name": "数据并行（Data Parallelism）",
+          "desc": "多GPU间数据分片与梯度同步的分布式训练基础",
+          "priority": "advanced"
+        },
+        {
+          "name": "训练监控与Loss分析",
+          "desc": "训练过程的可视化监控、Loss曲线解读与异常诊断",
+          "priority": "core"
+        }
+      ]
+    },
+    {
+      "group": "推理与部署实践",
+      "points": [
+        {
+          "name": "贪心解码（Greedy Search）",
+          "desc": "每步选择概率最高的token，简单但可能陷入重复",
+          "priority": "core"
+        },
+        {
+          "name": "采样策略（Temperature/Top-k/Top-p）",
+          "desc": "引入随机性的解码策略，控制生成多样性与质量",
+          "priority": "core"
+        },
+        {
+          "name": "Beam Search",
+          "desc": "宽度优先的序列搜索，在搜索空间与质量间取得平衡",
+          "priority": "advanced"
+        },
+        {
+          "name": "KV-Cache在推理中的应用",
+          "desc": "加速自回归生成的核心技术，避免重复计算已解码部分",
+          "priority": "core"
+        },
+        {
+          "name": "批量推理与动态序列长度",
+          "desc": "处理变长序列的批处理策略与padding优化",
+          "priority": "advanced"
+        },
+        {
+          "name": "模型量化（Quantization）",
+          "desc": "INT8/INT4量化原理与精度损失权衡",
+          "priority": "advanced"
+        },
+        {
+          "name": "推理引擎构建",
+          "desc": "从模型到可部署推理系统的工程化实现路径",
+          "priority": "advanced"
+        }
+      ]
+    },
+    {
+      "group": "进阶主题与扩展",
+      "points": [
+        {
+          "name": "RLHF与人类反馈强化学习",
+          "desc": "理解基于人类反馈的强化学习在LLM对齐中的应用",
+          "priority": "advanced"
+        },
+        {
+          "name": "LoRA与参数高效微调",
+          "desc": "低秩适配技术实现大模型低成本微调",
+          "priority": "advanced"
+        },
+        {
+          "name": "模型蒸馏与压缩",
+          "desc": "知识蒸馏将大模型能力迁移到小模型的技术",
+          "priority": "advanced"
+        },
+        {
+          "name": "LLM推理优化技术",
+          "desc": "连续批处理（Continuous Batching）、FlashAttention等优化方法",
+          "priority": "advanced"
+        }
+      ]
+    }
+  ],
+  "projectChapters": [
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "第 1 课 · 语言模型基础：从概率定义到自回归建模",
+      "desc": "系统讲解语言模型的概率定义、评估指标（困惑度），从 N-gram 到神经语言模型的演进，理解自回归条件概率分解与训练范式。",
+      "duration": "55 min",
+      "status": "done",
+      "objectives": [
+        "理解语言模型的概率定义，能够用条件概率链式法则描述文本生成过程",
+        "掌握困惑度（Perplexity）作为核心评估指标的计算方法及其含义",
+        "理解从 N-gram 到神经网络语言模型的技术演进与分布式表示的核心思想"
+      ],
+      "subs": [
+        "1.1 语言模型概率定义：链式法则与联合概率分解",
+        "1.2 评估指标：困惑度（Perplexity）的数学推导与实践解读",
+        "1.3 N-gram 模型回顾：平滑技术与长距离依赖的局限",
+        "1.4 神经语言模型：分布式词表示与端到端学习的革命性意义"
+      ],
+      "hasProject": false
+    },
+    {
+      "id": "c2",
+      "title": "第 2 课 · Transformer 架构总览与自注意力机制",
+      "desc": "建立对 Transformer 整体架构的系统认知，理解编码器-解码器与纯解码器（GPT）的架构差异，深入掌握 Query-Key-Value 视角下的自注意力数学原理。",
+      "duration": "60 min",
+      "status": "done",
+      "objectives": [
+        "理解 Transformer 整体架构：编码器-解码器模式与纯解码器（GPT）模式的适用场景",
+        "掌握自注意力机制中 Query、Key、Value 的数学含义与计算流程",
+        "理解 Scaled Dot-Product Attention 中缩放因子对梯度稳定性的关键作用"
+      ],
+      "subs": [
+        "2.1 Transformer 演进背景：从 RNN 到注意力机制的范式转变",
+        "2.2 编码器-解码器架构 vs 纯解码器（GPT）架构的对比分析",
+        "2.3 Self-Attention 的 Query-Key-Value 计算：数学原理与代码实现",
+        "2.4 Scaled Dot-Product Attention：缩放因子 √dk 的理论推导与梯度稳定性"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c3",
+      "title": "第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+      "desc": "掌握高质量训练数据的全链路处理流程：从原始语料清洗到 BPE 分词器的原理与训练，再到 PyTorch DataLoader 的高效数据加载实现。",
+      "duration": "60 min",
+      "status": "done",
+      "objectives": [
+        "掌握文本语料的去重、格式标准化、噪声过滤等数据质量控制技术",
+        "深入理解 BPE（Byte Pair Encoding）算法的训练过程与编码解码实现",
+        "能够使用 PyTorch DataLoader 实现大规模数据的批处理与高效预处理流水线"
+      ],
+      "subs": [
+        "3.1 原始语料清洗：去重策略、格式标准化与噪声过滤的工程实践",
+        "3.2 分词器原理：词级别 vs 子词级别的权衡与词汇表设计影响",
+        "3.3 BPE 算法详解：从词频统计到合并规则迭代训练的全过程",
+        "3.4 PyTorch DataLoader 实战：自定义 Dataset、collator 与多进程预取优化"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c4",
+      "title": "第 4 课 · 多头注意力、因果掩码与位置编码实现",
+      "desc": "系统实现 Transformer 的三个核心机制：Multi-Head Attention 的并行计算、Causal Mask 的下三角设计、以及多种位置编码的实现方式。",
+      "duration": "60 min",
+      "status": "done",
+      "objectives": [
+        "实现 Multi-Head Attention，理解多头注意力相比单头注意力的表达能力提升",
+        "掌握因果掩码（Causal Mask）实现，防止语言模型在训练时看到未来 Token",
+        "理解绝对位置编码（Sinusoidal）与相对位置编码的设计动机与代码实现"
+      ],
+      "subs": [
+        "4.1 Multi-Head Attention：并行计算实现与多头与单头表达能力的对比",
+        "4.2 因果掩码（Causal Mask）：下三角矩阵实现与序列长度的动态处理",
+        "4.3 绝对位置编码：Sinusoidal 位置编码的数学直觉与 PyTorch 实现",
+        "4.4 相对位置编码：RoPE 的旋转矩阵实现与其在长文本建模中的优势"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c5",
+      "title": "第 5 课 · Transformer 核心组件：残差、Norm 与 FFN",
+      "desc": "深入实现 Transformer 的基础构件：残差连接与跳跃连接的梯度优势、LayerNorm 的归一化机制、以及 FFN 层的升维-非线性-降维设计。",
+      "duration": "60 min",
+      "status": "done",
+      "objectives": [
+        "理解残差连接在 Transformer 中解决梯度消失问题的机制与代码实现",
+        "掌握 LayerNorm 的均值方差归一化维度选择及其与 BatchNorm 的核心区别",
+        "理解 FFN 层中升维-非线性-降维的设计原理，了解 SwiGLU 等激活函数变体"
+      ],
+      "subs": [
+        "5.1 残差连接与跳跃连接：梯度流分析与 Transformer 中的残差布局设计",
+        "5.2 Layer Normalization：归一化维度、ε 参数作用与 PyTorch 原生实现对比",
+        "5.3 前馈神经网络（FFN）：升维-非线性-降维的设计与 SwiGLU 变体实现",
+        "5.4 完整 Encoder/Decoder Block 组装：从模块到可配置 Transformer 的架构实践"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c6",
+      "title": "第 6 课 · 语言模型架构：Embedding、LM Head 与因果损失",
+      "desc": "从顶层设计完整的语言模型架构：词嵌入层的前向实现、LM Head 输出层的权重共享、以及因果语言建模的交叉熵损失函数实现。",
+      "duration": "55 min",
+      "status": "current",
+      "objectives": [
+        "实现从词 ID 到密集向量的词嵌入层（Embedding Layer），理解输入输出权重共享机制",
+        "掌握语言模型头（LM Head）如何将隐状态映射到词汇表概率分布",
+        "实现因果语言建模的 next token prediction 交叉熵损失，正确忽略 padding 位置"
+      ],
+      "subs": [
+        "6.1 词嵌入层（Embedding Layer）：随机初始化与 PyTorch nn.Embedding 实现",
+        "6.2 输入输出权重共享（tie_weights）：Embedding 与 LM Head 的权重绑定策略",
+        "6.3 因果语言建模损失：next token prediction 目标与 padding 位置忽略实现",
+        "6.4 完整 GPT 风格模型组装：嵌入层 + 多层 Transformer Block + LM Head"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c7",
+      "title": "第 7 课 · 模型架构进阶：KV-Cache、GQA 与参数初始化",
+      "desc": "提升模型推理效率与训练稳定性的关键技术：KV-Cache 在自回归推理中的加速原理、分组查询注意力 GQA 的计算优化、以及 GPT 风格的参数初始化策略。",
+      "duration": "60 min",
+      "status": "current",
+      "objectives": [
+        "理解 KV-Cache 机制在自回归推理时避免重复计算已解码部分的核心原理",
+        "掌握 Grouped Query Attention（GQA）通过减少 Key-Value 头数降低推理计算量",
+        "理解 GPT 风格的参数初始化方法：残差分支权重缩放、偏置置零等训练稳定性设计"
+      ],
+      "subs": [
+        "7.1 KV-Cache 机制：自回归推理中缓存 Key-Value 对的原理与内存管理策略",
+        "7.2 Multi-Query Attention 与 Grouped Query Attention：头数分组设计对比",
+        "7.3 模型参数初始化策略：残差分支权重缩放、偏置置零与输出层缩放",
+        "7.4 从零构建完整 GPT 模型：配置参数、权重初始化与前向传播验证"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c8",
+      "title": "第 8 课 · 预训练核心（上）：优化器、梯度与学习率调度",
+      "desc": "掌握模型预训练的基础核心技术：AdamW 优化器的权重衰减分离机制、梯度裁剪与梯度累积的实现、以及 Warmup-Cosine 学习率调度器的设计原理。",
+      "duration": "60 min",
+      "status": "current",
+      "objectives": [
+        "理解 AdamW 优化器的权重衰减分离特性与 epsilon 参数配置对训练稳定性的影响",
+        "实现梯度裁剪（Gradient Clipping）防止梯度爆炸的阈值设置与代码实现",
+        "实现梯度累积（Gradient Accumulation）通过小批量模拟大批量训练的技术"
+      ],
+      "subs": [
+        "8.1 AdamW 优化器：权重衰减分离原理、epsilon 配置与 PyTorch 实现",
+        "8.2 梯度裁剪（Gradient Clipping）：阈值选择与异常梯度检测",
+        "8.3 梯度累积（Gradient Accumulation）：累积步数与有效批大小的计算",
+        "8.4 Warmup-Cosine 学习率调度器：预热阶段设计原理与 PyTorch 实现"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c9",
+      "title": "第 9 课 · 预训练核心（下）：混合精度、分布式与数据配比",
+      "desc": "进阶预训练技术：使用 FP16/BF16 混合精度加速训练并节省显存、实现多 GPU 数据并行训练、以及多源数据的混合配比与采样策略设计。",
+      "duration": "60 min",
+      "status": "pending",
+      "objectives": [
+        "掌握混合精度训练（Mixed Precision）的 FP16/BF16 与 FP32 混合策略及显存优化",
+        "理解多 GPU 数据并行（Data Parallelism）的数据分片与梯度同步机制",
+        "掌握预训练数据配比设计与课程学习（Curriculum Learning）采样策略"
+      ],
+      "subs": [
+        "9.1 混合精度训练（Mixed Precision）：BF16 vs FP32、GradScaler 与 loss scaling",
+        "9.2 数据并行（Data Parallelism）：多 GPU 梯度同步原理与 PyTorch DDP 实战",
+        "9.3 预训练数据配比与采样：多源数据混合比例设计与去重质量控制",
+        "9.4 训练监控与 Loss 分析：可视化监控、Loss 曲线解读与异常诊断"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c10",
+      "title": "第 10 课 · 推理解码策略：从贪心到多样化采样",
+      "desc": "系统掌握自回归语言模型的推理解码技术：贪心解码的实现与局限、多样化采样策略（Temperature/Top-k/Top-p）的参数调控、以及 Beam Search 的宽度优先搜索优化。",
+      "duration": "60 min",
+      "status": "pending",
+      "objectives": [
+        "实现贪心解码（Greedy Search）并理解其在生成多样性上的局限性",
+        "掌握 Temperature、Top-k、Top-p 等采样策略的原理与参数调试对生成质量的影响",
+        "理解 Beam Search 的宽度优先搜索策略及其在搜索空间与生成质量间的权衡"
+      ],
+      "subs": [
+        "10.1 贪心解码（Greedy Search）：概率归一化、重复生成问题与终止条件判断",
+        "10.2 多样化采样策略：Temperature 温度控制、Top-k 截断、Top-p 核采样的原理",
+        "10.3 Beam Search：宽度扩展、beam 维护与长度惩罚的实现",
+        "10.4 KV-Cache 在推理中的集成：生成循环优化与 memory 效率权衡"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c11",
+      "title": "第 11 课 · 推理优化与部署：量化、批处理与推理引擎",
+      "desc": "面向生产环境的推理优化技术：INT8/INT4 模型量化原理与精度损失评估、变长序列的批量推理优化、以及 FlashAttention 等推理加速技术的集成。",
+      "duration": "60 min",
+      "status": "pending",
+      "objectives": [
+        "理解模型量化（Quantization）的 INT8/INT4 原理与精度损失评估方法",
+        "掌握变长序列的批量推理策略：动态 padding 与连续批处理（Continuous Batching）",
+        "理解 FlashAttention 在推理中提升 attention 计算效率的原理与集成方式"
+      ],
+      "subs": [
+        "11.1 模型量化（Quantization）：对称量化与非对称量化、GPTQ/AWQ 方案对比",
+        "11.2 批量推理与动态序列长度：packing 策略、attention mask 优化与 padding 处理",
+        "11.3 FlashAttention 集成：分块计算（Fused Kernel）与显存占用优化",
+        "11.4 推理引擎构建：从模型到可部署系统的工程化路径与性能基准测试"
+      ],
+      "hasProject": true
+    },
+    {
+      "id": "c12",
+      "title": "第 12 课 · 微调与能力增强：LoRA、RLHF 与模型蒸馏",
+      "desc": "大语言模型能力定制与增强的进阶技术：LoRA 低秩适配的参数高效微调、RLHF 人类反馈强化学习的对齐机制、以及知识蒸馏将大模型能力迁移到小模型的技术路径。",
+      "duration": "60 min",
+      "status": "pending",
+      "objectives": [
+        "理解 LoRA 低秩适配技术实现大模型低成本微调的原理与参数配置策略",
+        "掌握 RLHF 中 Reward Model 训练与 PPO 策略优化的关键步骤与挑战",
+        "理解模型蒸馏与压缩将大模型能力迁移到小模型的技术流程与效果评估"
+      ],
+      "subs": [
+        "12.1 LoRA 与参数高效微调：低秩分解原理、秩（rank）选择与目标模块配置",
+        "12.2 RLHF 与人类反馈强化学习：Reward Model 构建与 PPO 训练流程",
+        "12.3 模型蒸馏与压缩：知识蒸馏训练目标、温度设计与学生模型结构选择",
+        "12.4 综合项目实战：从预训练到微调的完整流程回顾与前沿方向展望"
+      ],
+      "hasProject": true
+    }
+  ],
+  "handout": {},
+  "lessonOutline": {
+    "c1": {
+      "title": "第 1 课 · 语言模型基础：从概率定义到自回归建模",
+      "content": "# 第 1 课：第 1 课 · 语言模型基础：从概率定义到自回归建模\n\n系统讲解语言模型的概率定义、评估指标（困惑度），从 N-gram 到神经语言模型的演进，理解自回归条件概率分解与训练范式。\n\n## 本节学习目标\n- 理解语言模型的概率定义，能够用条件概率链式法则描述文本生成过程\n- 掌握困惑度（Perplexity）作为核心评估指标的计算方法及其含义\n- 理解从 N-gram 到神经网络语言模型的技术演进与分布式表示的核心思想\n\n## 涉及知识点\n- 1.1 语言模型概率定义：链式法则与联合概率分解\n- 1.2 评估指标：困惑度（Perplexity）的数学推导与实践解读\n- 1.3 N-gram 模型回顾：平滑技术与长距离依赖的局限\n- 1.4 神经语言模型：分布式词表示与端到端学习的革命性意义\n\n## 对应项目任务\n- 本节偏概念讲解，无配套项目\n"
+    },
+    "c2": {
+      "title": "第 2 课 · Transformer 架构总览与自注意力机制",
+      "content": "# 第 2 课：第 2 课 · Transformer 架构总览与自注意力机制\n\n建立对 Transformer 整体架构的系统认知，理解编码器-解码器与纯解码器（GPT）的架构差异，深入掌握 Query-Key-Value 视角下的自注意力数学原理。\n\n## 本节学习目标\n- 理解 Transformer 整体架构：编码器-解码器模式与纯解码器（GPT）模式的适用场景\n- 掌握自注意力机制中 Query、Key、Value 的数学含义与计算流程\n- 理解 Scaled Dot-Product Attention 中缩放因子对梯度稳定性的关键作用\n\n## 涉及知识点\n- 2.1 Transformer 演进背景：从 RNN 到注意力机制的范式转变\n- 2.2 编码器-解码器架构 vs 纯解码器（GPT）架构的对比分析\n- 2.3 Self-Attention 的 Query-Key-Value 计算：数学原理与代码实现\n- 2.4 Scaled Dot-Product Attention：缩放因子 √dk 的理论推导与梯度稳定性\n\n## 对应项目任务\n- 本节配套一个动手项目，详见 project/ 目录\n"
+    },
+    "c3": {
+      "title": "第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+      "content": "# 第 3 课：第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载\n\n掌握高质量训练数据的全链路处理流程：从原始语料清洗到 BPE 分词器的原理与训练，再到 PyTorch DataLoader 的高效数据加载实现。\n\n## 本节学习目标\n- 掌握文本语料的去重、格式标准化、噪声过滤等数据质量控制技术\n- 深入理解 BPE（Byte Pair Encoding）算法的训练过程与编码解码实现\n- 能够使用 PyTorch DataLoader 实现大规模数据的批处理与高效预处理流水线\n\n## 涉及知识点\n- 3.1 原始语料清洗：去重策略、格式标准化与噪声过滤的工程实践\n- 3.2 分词器原理：词级别 vs 子词级别的权衡与词汇表设计影响\n- 3.3 BPE 算法详解：从词频统计到合并规则迭代训练的全过程\n- 3.4 PyTorch DataLoader 实战：自定义 Dataset、collator 与多进程预取优化\n\n## 对应项目任务\n- 本节配套一个动手项目，详见 project/ 目录\n"
+    },
+    "c4": {
+      "title": "第 4 课 · 多头注意力、因果掩码与位置编码实现",
+      "content": "# 第 4 课：第 4 课 · 多头注意力、因果掩码与位置编码实现\n\n系统实现 Transformer 的三个核心机制：Multi-Head Attention 的并行计算、Causal Mask 的下三角设计、以及多种位置编码的实现方式。\n\n## 本节学习目标\n- 实现 Multi-Head Attention，理解多头注意力相比单头注意力的表达能力提升\n- 掌握因果掩码（Causal Mask）实现，防止语言模型在训练时看到未来 Token\n- 理解绝对位置编码（Sinusoidal）与相对位置编码的设计动机与代码实现\n\n## 涉及知识点\n- 4.1 Multi-Head Attention：并行计算实现与多头与单头表达能力的对比\n- 4.2 因果掩码（Causal Mask）：下三角矩阵实现与序列长度的动态处理\n- 4.3 绝对位置编码：Sinusoidal 位置编码的数学直觉与 PyTorch 实现\n- 4.4 相对位置编码：RoPE 的旋转矩阵实现与其在长文本建模中的优势\n\n## 对应项目任务\n- 本节配套一个动手项目，详见 project/ 目录\n"
+    },
+    "c5": {
+      "title": "第 5 课 · Transformer 核心组件：残差、Norm 与 FFN",
+      "content": "# 第 5 课：第 5 课 · Transformer 核心组件：残差、Norm 与 FFN\n\n深入实现 Transformer 的基础构件：残差连接与跳跃连接的梯度优势、LayerNorm 的归一化机制、以及 FFN 层的升维-非线性-降维设计。\n\n## 本节学习目标\n- 理解残差连接在 Transformer 中解决梯度消失问题的机制与代码实现\n- 掌握 LayerNorm 的均值方差归一化维度选择及其与 BatchNorm 的核心区别\n- 理解 FFN 层中升维-非线性-降维的设计原理，了解 SwiGLU 等激活函数变体\n\n## 涉及知识点\n- 5.1 残差连接与跳跃连接：梯度流分析与 Transformer 中的残差布局设计\n- 5.2 Layer Normalization：归一化维度、ε 参数作用与 PyTorch 原生实现对比\n- 5.3 前馈神经网络（FFN）：升维-非线性-降维的设计与 SwiGLU 变体实现\n- 5.4 完整 Encoder/Decoder Block 组装：从模块到可配置 Transformer 的架构实践\n\n## 对应项目任务\n- 本节配套一个动手项目，详见 project/ 目录\n"
+    }
+  },
+  "projects": {
+    "c2": {
+      "title": "从零实现 Multi-Head Self-Attention",
+      "description": "通过亲手实现 QKV 计算、Scaled Dot-Product Attention 和 Multi-Head Attention，透彻理解 Transformer 注意力机制的核心数学原理与代码实现。你马上会在本课项目里用到这些核心组件。",
+      "currentFile": "project.md"
+    },
+    "c3": {
+      "title": "LLM 数据处理流水线",
+      "description": "从原始语料到模型可用的数据：构建完整的数据清洗、Tokenizer 训练与 DataLoader 加载流水线",
+      "currentFile": "project.md"
+    },
+    "c4": {
+      "title": "实现 Transformer 三大核心机制：多头注意力、因果掩码与位置编码",
+      "description": "从零实现 Multi-Head Attention、Causal Mask 和位置编码，掌握 Transformer 的核心组件",
+      "currentFile": "project.md"
+    },
+    "c5": {
+      "title": ",",
+      "description": ",",
+      "currentFile": "project.md"
+    }
+  },
+  "slides": {
+    "c1": [
+      {
+        "id": "s1",
+        "title": "语言模型基础",
+        "kind": "cover",
+        "h": "语言模型基础",
+        "sub": "概率定义 · 困惑度评估 · 技术演进",
+        "body": "语言模型基础\n概率定义 · 困惑度评估 · 技术演进",
+        "prompt": "语言模型基础\n概率定义 · 困惑度评估 · 技术演进",
+        "script": "欢迎来到《从零到一构建大语言模型》系列课程。我是这门课的讲师，今天我们要一起探索语言模型的核心概念。语言模型，听起来高大上，但其实它的本质很简单——它就是在学习怎么预测下一个词。听起来就像我们平时说话时的“灵光一闪”，只不过这次我们用数学和代码把它封装起来。整个课程会从最基础的概率定义开始，逐步深入到神经网络的具体实现。不管你是刚入门的新手，还是想系统梳理知识的老手，这门课都能带给你新的启发。让我们开始吧。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/000-cover.png",
+        "audioFile": "lessons/lesson-01-c1/audio/000-语言模型基础.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s2",
+        "title": "第一部分：语言模型是什么",
+        "kind": "title-body",
+        "h": "语言模型是什么：概率视角下的文本生成",
+        "sub": "",
+        "body": "## 语言模型是什么：概率视角下的文本生成\n\n### 核心概念\n\n语言模型（Language Model，LM）的本质是一个概率分布模型。给定一个词序列，语言模型计算这个序列出现的概率，或者在已知前文的条件下，预测下一个词出现的概率。\n\n如果我们用 $w_1, w_2, ..., w_n$ 表示一句话中的 $n$ 个词，语言模型的核心任务是计算：\n\n$$P(w_1, w_2, ..., w_n)$$\n\n这就是整个句子的联合概率分布。它告诉我们，看到这样一串词按这个顺序排列的「自然程度」有多高。",
+        "prompt": "## 语言模型是什么：概率视角下的文本生成\n\n### 核心概念\n\n语言模型（Language Model，LM）的本质是一个概率分布模型。给定一个词序列，语言模型计算这个序列出现的概率，或者在已知前文的条件下，预测下一个词出现的概率。\n\n如果我们用 $w_1, w_2, ..., w_n$ 表示一句话中的 $n$ 个词，语言模型的核心任务是计算：\n\n$$P(w_1, w_2, ..., w_n)$$\n\n这就是整个句子的联合概率分布。它告诉我们，看到这样一串词按这个顺序排列的「自然程度」有多高。",
+        "script": "语言模型到底是什么？简单来说，它是一个能计算一句话出现概率的系统。比如，同样是“我今天”，后面接“吃了苹果”和“吃了电脑”，前者概率显然更高。这背后用的就是条件概率。我们希望模型能判断一句话有多“像人话”，越接近人类表达的句子，它的概率越高。这样当我们用它生成文本时，就能挑选那些概率最高的词序列，从而得到流畅自然的回复。语言模型的核心任务就是给任意文本序列打一个分数。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/001-第一部分-语言模型是什么.png",
+        "audioFile": "lessons/lesson-01-c1/audio/001-第一部分-语言模型是什么.mp3",
+        "promptApproved": true
+      },
+      {
+        "id": "s3",
+        "title": "链式法则",
+        "kind": "title-body",
+        "h": "链式法则：拆解联合概率",
+        "sub": "",
+        "body": "### 链式法则：拆解联合概率\n\n直接计算整个句子的概率是很困难的。幸运的是，我们可以用**链式法则**（Chain Rule）把它分解成一系列条件概率的乘积：\n\n$$P(w_1, w_2, ..., w_n) = P(w_1) \\cdot P(w_2|w_1) \\cdot P(w_3|w_1, w_2) \\cdot ... \\cdot P(w_n|w_1, ..., w_{n-1})$$\n\n这个分解的意义在于：我们不需要直接预测整个句子，只需要逐个预测每个词在**给定前文**的条件下的概率。\n\n这就引出了**自回归（Autoregressive）建模**的核心思想——当前时刻的输出取决于所有历史信息：\n\n$$P(w_t | w_1, ..., w_{t-1})$$\n\n这正是 GPT 系列模型使用的范式，也是你接下来实现语言模型的基础框架。",
+        "prompt": "### 链式法则：拆解联合概率\n\n直接计算整个句子的概率是很困难的。幸运的是，我们可以用**链式法则**（Chain Rule）把它分解成一系列条件概率的乘积：\n\n$$P(w_1, w_2, ..., w_n) = P(w_1) \\cdot P(w_2|w_1) \\cdot P(w_3|w_1, w_2) \\cdot ... \\cdot P(w_n|w_1, ..., w_{n-1})$$\n\n这个分解的意义在于：我们不需要直接预测整个句子，只需要逐个预测每个词在**给定前文**的条件下的概率。\n\n这就引出了**自回归（Autoregressive）建模**的核心思想——当前时刻的输出取决于所有历史信息：\n\n$$P(w_t | w_1, ..., w_{t-1})$$\n\n这正是 GPT 系列模型使用的范式，也是你接下来实现语言模型的基础框架。",
+        "script": "那语言模型怎么计算一个句子的概率呢？关键就是链式法则。这个法则说，一句话的概率可以拆解成一系列条件概率的乘积。比如句子“今天天气真好”，它的概率等于第一个词“今天”的概率，乘以在“今天”条件下出现“天气”的概率，再乘以在前两个词条件下出现“真好”的概率。这样我们就把一个复杂的联合概率拆成了一连串的条件概率，每一步只需要预测下一个词。这就是语言模型的核心思路。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/002-链式法则.png",
+        "audioFile": "lessons/lesson-01-c1/audio/002-链式法则.mp3",
+        "promptApproved": true
+      },
+      {
+        "id": "s4",
+        "title": "概率计算示例",
+        "kind": "bullets",
+        "h": "示例：一句话的概率如何计算",
+        "sub": "",
+        "body": "### 示例：一句话的概率如何计算\n\n假设我们要计算「今天天气真好」这句话的概率：\n\n$$P(\\text{今},\\text{天},\\text{天},\\text{气},\\text{真},\\text{好}) = P(\\text{今}) \\times P(\\text{天}|\\text{今}) \\times P(\\text{天}|\\text{今},\\text{天}) \\times P(\\text{气}|\\text{今},\\text{天},\\text{天}) \\times ...$$\n\n- $P(\\text{今})$ 是「今」作为句子开头的概率\n- $P(\\text{天}|\\text{今})$ 是在已知「今」之后出现「天」的概率\n- 以此类推\n\n直观上，一句「今天天气真好」的概率应该远高于「今天好真天气」——后者几乎不会出现，因为每个词的条件概率在给定不合理的上文时会变得极小。",
+        "prompt": "### 示例：一句话的概率如何计算\n\n假设我们要计算「今天天气真好」这句话的概率：\n\n$$P(\\text{今},\\text{天},\\text{天},\\text{气},\\text{真},\\text{好}) = P(\\text{今}) \\times P(\\text{天}|\\text{今}) \\times P(\\text{天}|\\text{今},\\text{天}) \\times P(\\text{气}|\\text{今},\\text{天},\\text{天}) \\times ...$$\n\n- $P(\\text{今})$ 是「今」作为句子开头的概率\n- $P(\\text{天}|\\text{今})$ 是在已知「今」之后出现「天」的概率\n- 以此类推\n\n直观上，一句「今天天气真好」的概率应该远高于「今天好真天气」——后者几乎不会出现，因为每个词的条件概率在给定不合理的上文时会变得极小。",
+        "script": "光说不练假把设，我们来看一个实际的例子。假设有一句话是“我爱自然语言处理”。按照链式法则，它的概率等于P(我)乘以P(爱|我)乘以P(自然|我爱)乘以P(语言|我爱自然)乘以P(处理|我爱自然语言)。每一步我们都需要一个模型来计算这些条件概率。这个模型可以是查表得到的统计结果，也可以是神经网络学到的隐式表示。链式法则让我们把一个看似复杂的问题，分解成了可以逐个击破的小问题。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/003-概率计算示例.png",
+        "audioFile": "lessons/lesson-01-c1/audio/003-概率计算示例.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s5",
+        "title": "核心代码实现",
+        "kind": "code",
+        "h": "关键代码示意",
+        "sub": "",
+        "body": "### 关键代码示意\n\n```python\n# 语言模型的核心计算逻辑（伪代码）\ndef compute_sentence_probability(sentence, model):\n    \"\"\"\n    输入: sentence = [\"今\", \"天\", \"天\", \"气\", \"真\", \"好\"]\n    输出: 这句话的联合概率 P(w1, w2, ..., wn)\n    \"\"\"\n    log_prob = 0.0\n    \n    # 链式法则分解\n    for t in range(len(sentence)):\n        # 历史上下文\n        context = sentence[:t]  \n        # 当前词\n        current_word = sentence[t]  \n        # 计算条件概率 P(wt | w1, ..., w{t-1})\n        prob = model.get_probability(current_word, context)\n        # 用对数概率避免下溢\n        log_prob += math.log(prob)\n    \n    return math.exp(log_prob)\n```",
+        "prompt": "### 关键代码示意\n\n```python\n# 语言模型的核心计算逻辑（伪代码）\ndef compute_sentence_probability(sentence, model):\n    \"\"\"\n    输入: sentence = [\"今\", \"天\", \"天\", \"气\", \"真\", \"好\"]\n    输出: 这句话的联合概率 P(w1, w2, ..., wn)\n    \"\"\"\n    log_prob = 0.0\n    \n    # 链式法则分解\n    for t in range(len(sentence)):\n        # 历史上下文\n        context = sentence[:t]  \n        # 当前词\n        current_word = sentence[t]  \n        # 计算条件概率 P(wt | w1, ..., w{t-1})\n        prob = model.get_probability(current_word, context)\n        # 用对数概率避免下溢\n        log_prob += math.log(prob)\n    \n    return math.exp(log_prob)\n```",
+        "script": "接下来我们看看这个过程在代码里怎么实现。核心代码其实很简洁。我们先构建词汇表，然后根据训练语料统计每个词出现的次数，再计算条件概率。伪代码大概是：遍历语料的每个位置，取前面的词作为上下文，统计当前词出现的频率，最后用频率估计概率。这里有个关键点：上下文越长，统计的组合越多，数据就越稀疏，所以我们需要用平滑技术来处理未见过的组合。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/004-核心代码实现.png",
+        "audioFile": "lessons/lesson-01-c1/audio/004-核心代码实现.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s6",
+        "title": "概率计算的易错点",
+        "kind": "bullets",
+        "h": "易错点",
+        "sub": "",
+        "body": "### 易错点\n\n**混淆「条件概率」和「联合概率」**：初学者容易把 $P(w_t | w_{<t})$ 和 $P(w_1, ..., w_t)$ 混为一谈。前者是**预测**下一个词，后者是**整句话**的概率。训练时我们优化条件概率的对数似然，但评估时我们计算的是整个句子的联合概率（困惑度）。\n\n**忽视对数空间**：多个小于 1 的概率相乘会迅速趋近于零，导致数值下溢。在代码中始终使用对数概率（log-probability）进行累加，最后再 exp 回来。",
+        "prompt": "### 易错点\n\n**混淆「条件概率」和「联合概率」**：初学者容易把 $P(w_t | w_{<t})$ 和 $P(w_1, ..., w_t)$ 混为一谈。前者是**预测**下一个词，后者是**整句话**的概率。训练时我们优化条件概率的对数似然，但评估时我们计算的是整个句子的联合概率（困惑度）。\n\n**忽视对数空间**：多个小于 1 的概率相乘会迅速趋近于零，导致数值下溢。在代码中始终使用对数概率（log-probability）进行累加，最后再 exp 回来。",
+        "script": "讲到这里，有几个新手容易踩的坑需要强调。第一，别把概率和可能性混为一谈。概率是数学上的严格定义，不是模糊的“可能性”。第二，计算长句概率时，用链式法则拆解后每一步都是条件概率，不能把它们当成独立的。第三，词汇表的大小直接影响模型性能，太小了会无法区分语义，太大了又会导致数据稀疏。这个平衡需要根据具体任务来调整。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/005-概率计算的易错点.png",
+        "audioFile": "lessons/lesson-01-c1/audio/005-概率计算的易错点.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s7",
+        "title": "第二部分：困惑度",
+        "kind": "title-body",
+        "h": "困惑度：评估语言模型的核心指标",
+        "sub": "",
+        "body": "## 困惑度：评估语言模型的核心指标\n\n### 核心概念\n\n**困惑度（Perplexity，PPL）** 是评估语言模型质量最常用的指标。它本质上衡量的是模型对测试数据的「不确定度」——模型预测下一个词时，平均有多少个词需要「纠结」。\n\n困惑度的数学定义：\n\n$$\\text{Perplexity} = 2^{-\\frac{1}{N} \\sum_{i=1}^{N} \\log_2 P(w_i | w_{<i})}$$\n\n其中 $N$ 是测试集中词的总数。这个公式来自信息论，与交叉熵（Cross Entropy）密切相关：\n\n$$\\text{Perplexity} = 2^{\\text{CrossEntropy}}$$",
+        "prompt": "## 困惑度：评估语言模型的核心指标\n\n### 核心概念\n\n**困惑度（Perplexity，PPL）** 是评估语言模型质量最常用的指标。它本质上衡量的是模型对测试数据的「不确定度」——模型预测下一个词时，平均有多少个词需要「纠结」。\n\n困惑度的数学定义：\n\n$$\\text{Perplexity} = 2^{-\\frac{1}{N} \\sum_{i=1}^{N} \\log_2 P(w_i | w_{<i})}$$\n\n其中 $N$ 是测试集中词的总数。这个公式来自信息论，与交叉熵（Cross Entropy）密切相关：\n\n$$\\text{Perplexity} = 2^{\\text{CrossEntropy}}$$",
+        "script": "刚才我们理解了语言模型的基本原理，现在来看一个关键指标：困惑度。简单来说，困惑度衡量的是模型预测下一个词时的“不确定程度”。如果模型对一个句子很确定，它的困惑度就低；如果模型经常“猜错”，困惑度就高。困惑度越低，模型的语言理解能力就越强。所以我们训练语言模型，其实就是在不断降低困惑度。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/006-第二部分-困惑度.png",
+        "audioFile": "lessons/lesson-01-c1/audio/006-第二部分-困惑度.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s8",
+        "title": "如何理解困惑度",
+        "kind": "bullets",
+        "h": "如何理解困惑度",
+        "sub": "",
+        "body": "### 如何理解困惑度\n\n困惑度的直观含义可以用「选择题」来理解：\n\n- 困惑度 = **2**：模型在每一步只需要在 2 个等概率的词中做选择（相当于抛硬币）\n- 困惑度 = **10**：模型在每一步需要在 10 个等概率的词中做选择\n- 困惑度 = **100**：模型需要从 100 个候选词中猜，模型很不确定\n\n困惑度越**低**，模型越好。理想情况下（完美预测），困惑度等于 1。",
+        "prompt": "### 如何理解困惑度\n\n困惑度的直观含义可以用「选择题」来理解：\n\n- 困惑度 = **2**：模型在每一步只需要在 2 个等概率的词中做选择（相当于抛硬币）\n- 困惑度 = **10**：模型在每一步需要在 10 个等概率的词中做选择\n- 困惑度 = **100**：模型需要从 100 个候选词中猜，模型很不确定\n\n困惑度越**低**，模型越好。理想情况下（完美预测），困惑度等于 1。",
+        "script": "那困惑度具体怎么理解呢？想象你在玩一个猜词游戏，我说出前几个词，让你猜下一个会是什么。如果每次你都能轻松猜对，说明我对你的预测很准确，困惑度就低；如果每次你都一头雾水，说明我的表达很模糊，困惑度就高。语言模型的困惑度就是这个意思——它反映了模型对文本的预测能力。困惑度还可以用来比较不同模型的好坏，数值越低的模型通常更好。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/007-如何理解困惑度.png",
+        "audioFile": "lessons/lesson-01-c1/audio/007-如何理解困惑度.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s9",
+        "title": "数学推导",
+        "kind": "title-body",
+        "h": "数学推导：从交叉熵到困惑度",
+        "sub": "",
+        "body": "### 数学推导：从交叉熵到困惑度\n\n交叉熵衡量的是真实分布 $p$ 与预测分布 $q$ 之间的差异：\n\n$$H(p, q) = -\\frac{1}{N} \\sum_{i=1}^{N} \\sum_{w} p(w|w_{<i}) \\log_2 q(w|w_{<i})$$\n\n当测试集的**真实分布** $p$ 就是由数据本身决定时，上式简化为：\n\n$$H = -\\frac{1}{N} \\sum_{i=1}^{N} \\log_2 P(w_i | w_{<i})$$\n\n这就是我们用于计算困惑度的交叉熵。取 2 的幂次得到困惑度：\n\n$$\\text{PPL} = 2^{H} = \\left( \\prod_{i=1}^{N} \\frac{1}{P(w_i | w_{<i})} \\right)^{\\frac{1}{N}}$$\n\n连乘的形式解释了为什么叫「困惑」——它像是所有条件概率的倒数的几何平均，衡量了模型预测的「平均分叉数」。",
+        "prompt": "### 数学推导：从交叉熵到困惑度\n\n交叉熵衡量的是真实分布 $p$ 与预测分布 $q$ 之间的差异：\n\n$$H(p, q) = -\\frac{1}{N} \\sum_{i=1}^{N} \\sum_{w} p(w|w_{<i}) \\log_2 q(w|w_{<i})$$\n\n当测试集的**真实分布** $p$ 就是由数据本身决定时，上式简化为：\n\n$$H = -\\frac{1}{N} \\sum_{i=1}^{N} \\log_2 P(w_i | w_{<i})$$\n\n这就是我们用于计算困惑度的交叉熵。取 2 的幂次得到困惑度：\n\n$$\\text{PPL} = 2^{H} = \\left( \\prod_{i=1}^{N} \\frac{1}{P(w_i | w_{<i})} \\right)^{\\frac{1}{N}}$$\n\n连乘的形式解释了为什么叫「困惑」——它像是所有条件概率的倒数的几何平均，衡量了模型预测的「平均分叉数」。",
+        "script": "接下来我们深入数学层面，看看困惑度是怎么从交叉熵推导出来的。交叉熵是衡量两个概率分布差异的指标，我们用它来衡量模型预测分布和真实分布的差距。平均交叉熵越小，模型就越接近真实。然后我们把交叉熵指数化，就得到了困惑度。公式上，困惑度等于2的交叉熵次方。换句话说，困惑度就是每一步平均需要猜测的词数。指数化这一步看起来简单，但它让困惑度有了一个直观的物理意义。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/008-数学推导.png",
+        "audioFile": "lessons/lesson-01-c1/audio/008-数学推导.mp3",
+        "promptApproved": true
+      },
+      {
+        "id": "s10",
+        "title": "困惑度代码实现",
+        "kind": "code",
+        "h": "示例代码",
+        "sub": "",
+        "body": "### 示例代码\n\n```python\nimport math\n\ndef calculate_perplexity(test_data, model):\n    \"\"\"\n    计算测试集上的困惑度\n    \n    参数:\n        test_data: List[str], 词序列列表\n        model: 实现 get_probability(word, context) 的语言模型\n    返回:\n        float: 困惑度值\n    \"\"\"\n    total_log_prob = 0.0\n    total_words = 0\n    \n    for sentence in test_data:\n        words = sentence  # 假设已经是词列表\n        for t in range(len(words)):\n            context = words[:t]\n            word = words[t]\n            prob = model.get_probability(word, context)\n            # 使用对数概率避免下溢\n            total_log_prob += math.log(prob, 2)\n            total_words += 1\n    \n    # 交叉熵\n    cross_entropy = -total_log_prob / total_words\n    # 困惑度\n    perplexity = 2 ** cross_entropy\n    \n    return perplexity\n```",
+        "prompt": "### 示例代码\n\n```python\nimport math\n\ndef calculate_perplexity(test_data, model):\n    \"\"\"\n    计算测试集上的困惑度\n    \n    参数:\n        test_data: List[str], 词序列列表\n        model: 实现 get_probability(word, context) 的语言模型\n    返回:\n        float: 困惑度值\n    \"\"\"\n    total_log_prob = 0.0\n    total_words = 0\n    \n    for sentence in test_data:\n        words = sentence  # 假设已经是词列表\n        for t in range(len(words)):\n            context = words[:t]\n            word = words[t]\n            prob = model.get_probability(word, context)\n            # 使用对数概率避免下溢\n            total_log_prob += math.log(prob, 2)\n            total_words += 1\n    \n    # 交叉熵\n    cross_entropy = -total_log_prob / total_words\n    # 困惑度\n    perplexity = 2 ** cross_entropy\n    \n    return perplexity\n```",
+        "script": "现在我们用代码来演示困惑度的计算。首先我们需要模型能输出每个词的条件概率分布，然后对整个句子计算对数概率，除以句子长度后取负，再求指数。这个过程可以用常见的深度学习框架快速实现。关键是注意对数概率的累加和平均，以及最后的指数运算。代码虽然短，但每一步都有明确的数学含义。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/009-困惑度代码实现.png",
+        "audioFile": "lessons/lesson-01-c1/audio/009-困惑度代码实现.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s11",
+        "title": "困惑度的易错点",
+        "kind": "bullets",
+        "h": "易错点",
+        "sub": "",
+        "body": "### 易错点\n\n**困惑度不是准确率**：困惑度 10 不意味着模型有 10% 的准确率。它只说明模型每一步平均要「猜」10 个选项。困惑度越低越好，但它是一个相对的、内部的一致性指标，不直接等同于下游任务的表现。\n\n**不同底数的困惑度不可比较**：如果使用自然对数（ln）而非以 2 为底，对数概率的数值会不同，导致困惑度数值也不同。比较模型时务必确保使用相同的底数（通常取 2 或自然对数 e，但需保持一致）。\n\n**分母是 token 数不是句子数**：计算交叉熵时，$N$ 是测试集中**所有 token 的总数**，不是句子数。一句长句和十句短句的困惑度计算方式可能完全不同。",
+        "prompt": "### 易错点\n\n**困惑度不是准确率**：困惑度 10 不意味着模型有 10% 的准确率。它只说明模型每一步平均要「猜」10 个选项。困惑度越低越好，但它是一个相对的、内部的一致性指标，不直接等同于下游任务的表现。\n\n**不同底数的困惑度不可比较**：如果使用自然对数（ln）而非以 2 为底，对数概率的数值会不同，导致困惑度数值也不同。比较模型时务必确保使用相同的底数（通常取 2 或自然对数 e，但需保持一致）。\n\n**分母是 token 数不是句子数**：计算交叉熵时，$N$ 是测试集中**所有 token 的总数**，不是句子数。一句长句和十句短句的困惑度计算方式可能完全不同。",
+        "script": "这里容易出错的地方是混淆了不同层面的计算。有人会问：为什么不直接用概率的乘积来评估？因为概率的乘积会随着句子长度指数级下降，数值太小不方便比较，所以要对长度做归一化。还有人会在取对数时忘记加负号，导致符号错误。记住，对数概率要取平均再取负，这是交叉熵的标准形式。最后求指数得到困惑度，整个过程要保持数值稳定，避免溢出。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/010-困惑度的易错点.png",
+        "audioFile": "lessons/lesson-01-c1/audio/010-困惑度的易错点.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s12",
+        "title": "第三部分：技术演进",
+        "kind": "title-body",
+        "h": "从 N-gram 到神经网络：语言模型的技术演进",
+        "sub": "",
+        "body": "## 从 N-gram 到神经网络：语言模型的技术演进\n\n### 核心概念\n\n语言模型的发展经历了两个主要阶段：**统计语言模型时代**（以 N-gram 为代表）和**神经语言模型时代**（以 Word2Vec 和循环神经网络为代表）。\n\n两者的根本区别在于**如何表示和利用上下文**。",
+        "prompt": "## 从 N-gram 到神经网络：语言模型的技术演进\n\n### 核心概念\n\n语言模型的发展经历了两个主要阶段：**统计语言模型时代**（以 N-gram 为代表）和**神经语言模型时代**（以 Word2Vec 和循环神经网络为代表）。\n\n两者的根本区别在于**如何表示和利用上下文**。",
+        "script": "回顾完语言模型的基础知识，我们来看看它的发展历程。最早是基于统计的N-gram模型，后来出现了神经语言模型。两者的核心区别在于对“语言规律”的表示方式——前者靠数数，后者靠学习。理解这段演进，能帮我们更深入地把握现代大模型的设计思路。接下来我们就详细拆解这两种方法。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/011-第三部分-技术演进.png",
+        "audioFile": "lessons/lesson-01-c1/audio/011-第三部分-技术演进.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s13",
+        "title": "N-gram 模型",
+        "kind": "title-body",
+        "h": "N-gram 模型：基于计数的朴素方法",
+        "sub": "",
+        "body": "### N-gram 模型：基于计数的朴素方法\n\nN-gram 模型是最简单的语言模型。它假设第 $t$ 个词的概率只与前面 $N-1$ 个词有关：\n\n$$P(w_t | w_1, ..., w_{t-1}) \\approx P(w_t | w_{t-N+1}, ..., w_{t-1})$$\n\n当 $N=2$ 时是 bigram，只看前一个词；当 $N=3$ 时是 trigram，看前两个词。\n\n**训练方式**很简单：统计语料库中 N-gram 的出现频率，然后用最大似然估计计算条件概率：\n\n$$P(w_t | w_{t-1}) = \\frac{\\text{Count}(w_{t-1}, w_t)}{\\text{Count}(w_{t-1})}$$",
+        "prompt": "### N-gram 模型：基于计数的朴素方法\n\nN-gram 模型是最简单的语言模型。它假设第 $t$ 个词的概率只与前面 $N-1$ 个词有关：\n\n$$P(w_t | w_1, ..., w_{t-1}) \\approx P(w_t | w_{t-N+1}, ..., w_{t-1})$$\n\n当 $N=2$ 时是 bigram，只看前一个词；当 $N=3$ 时是 trigram，看前两个词。\n\n**训练方式**很简单：统计语料库中 N-gram 的出现频率，然后用最大似然估计计算条件概率：\n\n$$P(w_t | w_{t-1}) = \\frac{\\text{Count}(w_{t-1}, w_t)}{\\text{Count}(w_{t-1})}$$",
+        "script": "先说N-gram模型。它是语言模型的开山之作，原理很朴素：根据前N-1个词来预测第N个词。N等于1就是unigram，只统计单个词的出现频率；N等于2是bigram，看前一个词对当前词的影响；N等于3是trigram，以此类推。N-gram模型本质上是基于计数的平滑概率估计，它不需要显式的语义理解，直接靠统计取胜。但这种方法的局限也很明显：上下文太短，捕捉不到长距离依赖；数据稀疏严重，需要各种平滑技巧。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/012-n-gram-模型.png",
+        "audioFile": "lessons/lesson-01-c1/audio/012-n-gram-模型.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s14",
+        "title": "N-gram 代码与平滑技术",
+        "kind": "code",
+        "h": "N-gram 模型实现与平滑技术",
+        "sub": "",
+        "body": "```python\n# N-gram 模型训练（简化示例）\nfrom collections import defaultdict\nimport math\n\nclass NgramModel:\n    def __init__(self, n):\n        self.n = n\n        # 存储 (context, word) -> count\n        self.ngram_counts = defaultdict(lambda: defaultdict(int))\n        # 存储 context -> total_count\n        self.context_counts = defaultdict(int)\n    \n    def train(self, corpus):\n        \"\"\"训练：统计词频\"\"\"\n        for sentence in corpus:\n            words = [\"<s>\"] * (self.n - 1) + sentence + [\"</s>\"]\n            for i in range(self.n - 1, len(words)):\n                context = tuple(words[i - self.n + 1:i])\n                word = words[i]\n                self.ngram_counts[context][word] += 1\n                self.context_counts[context] += 1\n    \n    def get_prob(self, word, context):\n        \"\"\"计算 P(word | context)\"\"\"\n        context = tuple(context[-(self.n - 1):])\n        count = self.ngram_counts[context][word]\n        total = self.context_counts[context]\n        # 平滑处理避免零概率\n        return (count + 0.1) / (total + 0.1 * len(self.ngram_counts[context]))\n```\n\n**平滑技术**是 N-gram 的关键技术之一。因为语言中有大量未在训练语料中出现的 N-gram，直接用最大似然估计会给这些情况分配零概率。常用方法包括拉普拉斯平滑、Add-k 平滑和 Kneser-Ney 平滑等。\n\n**致命缺陷**：N-gram 只能利用最近 $N-1$ 个词的局部上下文。当 $N$ 增大时，数据稀疏问题急剧恶化；当需要建模长距离依赖时，N-gram 完全无能为力。",
+        "prompt": "性感美女",
+        "script": "我们来实现一个简单的N-gram模型。核心是构建N-gram的计数表，然后用最大似然估计计算条件概率。平滑技术是重点，比如拉普拉斯平滑给每种组合都加一个常数，避免零概率；Kneser-Ney平滑则考虑上下文的区分度。代码里要注意的是，随着N增大，计数表会指数膨胀，所以通常N不会超过5。这个实现虽然简单，但已经包含了N-gram的核心思想。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/013-n-gram-代码与平滑技术.png",
+        "audioFile": "lessons/lesson-01-c1/audio/013-n-gram-代码与平滑技术.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s15",
+        "title": "神经语言模型的两大突破",
+        "kind": "title-body",
+        "h": "神经语言模型：分布式表示的革命",
+        "sub": "",
+        "body": "### 神经语言模型：分布式表示的革命\n\n神经语言模型（Nerual Language Model）用**神经网络**替代了查表式的计数方法，带来两个根本性突破：\n\n**1. 分布式词表示（Word Embedding）**\n\n不再把每个词当作独立的符号（one-hot 向量），而是用一个稠密的低维向量（embedding）来表示词：\n\n```python\n# 词嵌入的简单理解\nimport torch\nimport torch.nn as nn\n\nvocab_size = 10000\nembedding_dim = 256\n\n# 词嵌入层\nembedding = nn.Embedding(vocab_size, embedding_dim)\n\n# 输入: 词在词典中的索引\nword_index = torch.tensor([42])  # 假设 \"hello\" 的索引是 42\n\n# 输出: 256 维的稠密向量\nvector = embedding(word_index)  # shape: [1, 256]\n```\n\n相似语义的词在向量空间中距离更近。这解决了 **数据稀疏** 问题：即使某个特定的 N-gram 从未出现，模型仍可以通过学习词之间的语义关系来泛化。",
+        "prompt": "### 神经语言模型：分布式表示的革命\n\n神经语言模型（Nerual Language Model）用**神经网络**替代了查表式的计数方法，带来两个根本性突破：\n\n**1. 分布式词表示（Word Embedding）**\n\n不再把每个词当作独立的符号（one-hot 向量），而是用一个稠密的低维向量（embedding）来表示词：\n\n```python\n# 词嵌入的简单理解\nimport torch\nimport torch.nn as nn\n\nvocab_size = 10000\nembedding_dim = 256\n\n# 词嵌入层\nembedding = nn.Embedding(vocab_size, embedding_dim)\n\n# 输入: 词在词典中的索引\nword_index = torch.tensor([42])  # 假设 \"hello\" 的索引是 42\n\n# 输出: 256 维的稠密向量\nvector = embedding(word_index)  # shape: [1, 256]\n```\n\n相似语义的词在向量空间中距离更近。这解决了 **数据稀疏** 问题：即使某个特定的 N-gram 从未出现，模型仍可以通过学习词之间的语义关系来泛化。",
+        "script": "神经语言模型的出现是一次革命。它不再靠数数，而是用神经网络来学习词的分布式表示。什么意思呢？每个词不再是一个独立的符号，而是一个稠密的向量，向量里蕴含了词的语义信息。这样，相似的词会有相似的向量，上下文相似的词也会学到相似的表示。神经网络能自动捕捉这些统计规律，比手工设计N-gram要灵活得多。而且，神经网络的参数是连续的，可以通过梯度下降来优化，这为大规模训练提供了可能。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/014-神经语言模型的两大突破.png",
+        "audioFile": "lessons/lesson-01-c1/audio/014-神经语言模型的两大突破.mp3",
+        "promptApproved": true
+      },
+      {
+        "id": "s16",
+        "title": "端到端学习",
+        "kind": "bullets",
+        "h": "端到端学习",
+        "sub": "",
+        "body": "**2. 端到端学习**\n\nN-gram 需要人工设计平滑策略，而神经网络语言模型通过反向传播和梯度下降，直接从原始语料中学习输入到输出的映射。模型的所有参数（包括词嵌入层）一起优化，目标只有一个：**最小化困惑度（或最大化对数似然）**。",
+        "prompt": "**2. 端到端学习**\n\nN-gram 需要人工设计平滑策略，而神经网络语言模型通过反向传播和梯度下降，直接从原始语料中学习输入到输出的映射。模型的所有参数（包括词嵌入层）一起优化，目标只有一个：**最小化困惑度（或最大化对数似然）**。",
+        "script": "神经语言模型有一个核心优势：端到端学习。从输入的原始文本到输出的概率分布，整个过程由一个统一的模型完成。我们不需要显式地设计特征工程，也不需要手工标注语言学知识。模型直接从数据中学习，哪些模式重要、怎么组合，都由数据说了算。这种方式让模型能适应各种下游任务，也为后来的预训练-微调范式奠定了基础。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/015-端到端学习.png",
+        "audioFile": "lessons/lesson-01-c1/audio/015-端到端学习.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s17",
+        "title": "技术演进脉络",
+        "kind": "bullets",
+        "h": "技术演进脉络",
+        "sub": "",
+        "body": "### 技术演进脉络\n\n| 特性 | N-gram | 神经语言模型 |\n|------|--------|-------------|\n| 上下文表示 | 离散计数，局部 | 连续向量，全局 |\n| 长距离依赖 | 完全受限 | 理论可建模（实际取决于架构） |\n| 未登录词处理 | 平滑勉强调和 | 自然泛化 |\n| 参数量 | 小（但存储计数表大） | 大（集中在嵌入层） |\n\n**进阶路标**：循环神经网络（RNN）通过隐藏状态传递历史信息；长短期记忆网络（LSTM）和门控循环单元（GRU）解决了 RNN 的梯度消失问题；Transformer 通过自注意力机制彻底打破了距离限制。这些内容将在后续课程中展开。",
+        "prompt": "### 技术演进脉络\n\n| 特性 | N-gram | 神经语言模型 |\n|------|--------|-------------|\n| 上下文表示 | 离散计数，局部 | 连续向量，全局 |\n| 长距离依赖 | 完全受限 | 理论可建模（实际取决于架构） |\n| 未登录词处理 | 平滑勉强调和 | 自然泛化 |\n| 参数量 | 小（但存储计数表大） | 大（集中在嵌入层） |\n\n**进阶路标**：循环神经网络（RNN）通过隐藏状态传递历史信息；长短期记忆网络（LSTM）和门控循环单元（GRU）解决了 RNN 的梯度消失问题；Transformer 通过自注意力机制彻底打破了距离限制。这些内容将在后续课程中展开。",
+        "script": "技术演进的脉络是这样的：N-gram开启了基于统计的范式，但受限于上下文长度和稀疏问题；神经语言模型用分布式表示突破了这些瓶颈，但它本身是局部模型；Transformer架构进一步提升了建模长距离依赖的能力；最后，GPT系列证明了超大规模语言模型+预训练+提示的威力。每一个节点都是在前一个基础上改进的，理解这个脉络能帮我们看清当前技术的来龙去脉。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/016-技术演进脉络.png",
+        "audioFile": "lessons/lesson-01-c1/audio/016-技术演进脉络.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s18",
+        "title": "神经语言模型的易错点",
+        "kind": "bullets",
+        "h": "易错点",
+        "sub": "",
+        "body": "### 易错点\n\n**混淆「词嵌入的维度」和「词向量的语义质量」**： embedding_dim=512 不一定比 128 好，更大的维度带来更多参数，需要更多数据训练。维度是超参数，取决于任务规模和数据量。\n\n**忽视上下文窗口之外的依赖**：即使是神经语言模型，如果架构设计不当（如 N-gram 式的滑动窗口），仍然无法捕获长距离依赖。选择合适的模型架构（如 Transformer）对于现代 NLP 任务至关重要。\n\n**忘记归一化**：神经网络输出的是未归一化的 logit，需要通过 softmax 转换为概率分布。训练时用 CrossEntropyLoss 自动处理，但自己实现时别忘了这一步。",
+        "prompt": "### 易错点\n\n**混淆「词嵌入的维度」和「词向量的语义质量」**： embedding_dim=512 不一定比 128 好，更大的维度带来更多参数，需要更多数据训练。维度是超参数，取决于任务规模和数据量。\n\n**忽视上下文窗口之外的依赖**：即使是神经语言模型，如果架构设计不当（如 N-gram 式的滑动窗口），仍然无法捕获长距离依赖。选择合适的模型架构（如 Transformer）对于现代 NLP 任务至关重要。\n\n**忘记归一化**：神经网络输出的是未归一化的 logit，需要通过 softmax 转换为概率分布。训练时用 CrossEntropyLoss 自动处理，但自己实现时别忘了这一步。",
+        "script": "学习这部分内容有几个容易混淆的概念要提醒。第一，不要把N-gram的N和神经网络的层数搞混，它们是两回事。第二，分布式表示不是简单的独热编码向量化，而是一种语义空间中的连续表示。第三，困惑度是衡量模型性能的相对指标，不是绝对的好坏的阈值。第四，从N-gram到神经网络的转变，本质是从计数到学习的转变，背后是表示方式的革新。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/017-神经语言模型的易错点.png",
+        "audioFile": "lessons/lesson-01-c1/audio/017-神经语言模型的易错点.mp3",
+        "promptApproved": true,
+        "imageWarning": null
+      },
+      {
+        "id": "s19",
+        "title": "本课项目预告",
+        "kind": "title-body",
+        "h": "本课项目预告",
+        "sub": "",
+        "body": "> **你马上会在本课项目里用到它**：你将实现一个基于神经网络的语言模型，使用词嵌入表示词汇，用端到端的方式训练，并最终用困惑度评估模型表现。这是从「数数」到「学习」的质的飞跃。",
+        "prompt": "> **你马上会在本课项目里用到它**：你将实现一个基于神经网络的语言模型，使用词嵌入表示词汇，用端到端的方式训练，并最终用困惑度评估模型表现。这是从「数数」到「学习」的质的飞跃。",
+        "script": "学完了这些基础概念，是不是有点迫不及待想动手实践了？下一课我们将一起用PyTorch实现一个基于RNN的语言模型，从数据处理到模型训练，从困惑度评估到文本生成，完整走一遍流程。实战环节会用到真实的语料库，你将亲手训练一个能写段落的模型。准备好你的代码编辑器，我们下节课见。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/018-本课项目预告.png",
+        "audioFile": "lessons/lesson-01-c1/audio/018-本课项目预告.mp3",
+        "promptApproved": true,
+        "imageWarning": "图片疑似内容过少或对比度过低，请检查后决定是否重新生成"
+      },
+      {
+        "id": "s20",
+        "title": "结尾页",
+        "kind": "cover",
+        "h": "语言模型基础",
+        "sub": "概率定义 · 困惑度评估 · 技术演进",
+        "body": "语言模型基础\n概率定义 · 困惑度评估 · 技术演进\n课程结束",
+        "prompt": "语言模型基础\n概率定义 · 困惑度评估 · 技术演进\n课程结束",
+        "script": "这节课我们系统梳理了语言模型的核心概念：从概率视角理解文本生成，用链式法则拆解联合概率，通过困惑度评估模型性能，然后回顾了从N-gram到神经网络的技术演进。关键点在于，语言模型的本质是学习词的分布规律，无论是统计计数还是神经网络学习，都是为了更准确地预测下一个词。下一课我们将进入实战环节，用代码实现这些理论。巩固今天的内容，为实践做好准备。语言模型基础就到这里，我是讲师，我们下节课继续。",
+        "imageStatus": "ready",
+        "imageFile": "lessons/lesson-01-c1/slides/019-结尾页.png",
+        "audioFile": "lessons/lesson-01-c1/audio/019-结尾页.mp3",
+        "promptApproved": true
+      }
+    ],
+    "c2": [
+      {
+        "id": "s1",
+        "title": "第 2 课 · Transformer 架构总览与自注意力机制",
+        "kind": "cover",
+        "h": "第 2 课 · Transformer 架构总览与自注意力机制",
+        "sub": "从零到一构建大语言模型：代码驱动的LLM实战课",
+        "body": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 2 课 · Transformer 架构总览与自注意力机制",
+        "prompt": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 2 课 · Transformer 架构总览与自注意力机制",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s2",
+        "title": "2.1 从 RNN 到注意力机制：范式转变的本质",
+        "kind": "title-body",
+        "h": "2.1 从 RNN 到注意力机制：范式转变的本质",
+        "sub": "",
+        "body": "## 2.1 从 RNN 到注意力机制：范式转变的本质\n\n### 概念解释\n\n在 Transformer 出现之前，循环神经网络（RNN）及其改进版本（LSTM、GRU）是序列建模的主流方法。RNN 的核心思想是将序列信息逐个处理，每一步的隐藏状态都依赖于前一步的隐藏状态，形成一条「信息链」。这种设计天然适合处理序列数据，但也带来了两个根本性瓶颈。\n\n**长期依赖问题**是第一个瓶颈。当序列长度增加时，信息需要经过多个时间步才能传递，这导致梯度在反向传播时指数级衰减或爆炸。LSTM 和 GRU 通过门控机制部分缓解了这个问题，但无法彻底解决——对于几十上百个时间步的依赖关系，模型仍然难以有效学习。\n\n**并行计算受限**是第二个瓶颈。由于每一步的计算依赖于前一步的输出，整个序列必须按顺序处理。这在训练时严重限制了 GPU 的并行计算能力，也使得训练长序列变得极其耗时。\n\n注意力机制（Attention Mechanism）的提出正是为了解决这两个问题。它的核心思想是：**在处理序列中的某个位置时，不再只能依赖相邻的上一步信息，而是可以直接「关注」序列中的任意位置。** 这就像你阅读一篇文章时，可以随时回头查看之前读过的任意段落，而不必一字一句地线性回忆。\n\n这种范式转变的意义远超技术改进本身。它打破了序列建模必须依赖时间步递进的限制，使得模型可以同时看到序列的所有位置，并通过学习来决定关注哪些部分。",
+        "prompt": "## 2.1 从 RNN 到注意力机制：范式转变的本质\n\n### 概念解释\n\n在 Transformer 出现之前，循环神经网络（RNN）及其改进版本（LSTM、GRU）是序列建模的主流方法。RNN 的核心思想是将序列信息逐个处理，每一步的隐藏状态都依赖于前一步的隐藏状态，形成一条「信息链」。这种设计天然适合处理序列数据，但也带来了两个根本性瓶颈。\n\n**长期依赖问题**是第一个瓶颈。当序列长度增加时，信息需要经过多个时间步才能传递，这导致梯度在反向传播时指数级衰减或爆炸。LSTM 和 GRU 通过门控机制部分缓解了这个问题，但无法彻底解决——对于几十上百个时间步的依赖关系，模型仍然难以有效学习。\n\n**并行计算受限**是第二个瓶颈。由于每一步的计算依赖于前一步的输出，整个序列必须按顺序处理。这在训练时严重限制了 GPU 的并行计算能力，也使得训练长序列变得极其耗时。\n\n注意力机制（Attention Mechanism）的提出正是为了解决这两个问题。它的核心思想是：**在处理序列中的某个位置时，不再只能依赖相邻的上一步信息，而是可以直接「关注」序列中的任意位置。** 这就像你阅读一篇文章时，可以随时回头查看之前读过的任意段落，而不必一字一句地线性回忆。\n\n这种范式转变的意义远超技术改进本身。它打破了序列建模必须依赖时间步递进的限制，使得模型可以同时看到序列的所有位置，并通过学习来决定关注哪些部分。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s3",
+        "title": "示例",
+        "kind": "bullets",
+        "h": "示例",
+        "sub": "",
+        "body": "### 示例\n\n考虑翻译任务：「The cat sat on the mat because it was tired.」（因为累了，猫坐在垫子上。）\n\n对于 RNN，当模型翻译到「it」时，「it」指向「cat」的信息已经经过了多个时间步，很可能已经被稀释或扭曲。\n\n对于注意力机制，模型在翻译「it」时可以直接计算「it」与所有词的注意力权重，清晰地看到「it」与「cat」的关联度最高。这种直接建立的长距离关联学习，是 RNN 难以企及的。\n\n### 易错点\n\n- **误以为注意力机制是 RNN 的替代品**：实际上，注意力机制是一种「可学习的加权聚合」思想，它可以与 RNN 结合（注意力用于聚合 RNN 隐藏状态），也可以完全替代 RNN 的序列传递角色（Transformer）。\n- **混淆「注意力」与「记忆」**：注意力机制学习的不是存储和检索，而是根据当前上下文动态决定信息聚合权重。\n\n## 2.2 编码器-解码器架构与纯解码器架构\n\n### 概念解释\n\n理解 Transformer 的架构变体，需要先区分两种核心设计模式。\n\n**编码器-解码器架构（Encoder-Decoder）** 是 original Transformer（Vaswani et al., 2017）采用的设计，也称为「Encoder-only + Decoder-only」模式：\n\n- **编码器**由多个相同的层堆叠而成，每层包含自注意力子层和前馈网络子层。编码器的自注意力是**双向**的——每个位置可以看到序列中的所有位置，包括自身和后续位置。\n- **解码器**同样由多个相同的层堆叠而成，但每个解码器层包含三个子层：掩码自注意力（Masked Self-Attention）、编码器-解码器注意力（Cross-Attention）、前馈网络。掩码自注意力确保解码器只能看到当前位置及之前的内容；编码器-解码器注意力允许解码器在生成每个词时「查询」编码器的输出。\n\n这种架构适合 **输入和输出是不同序列** 的任务，如机器翻译（源语言→目标语言）、文本摘要（原文→摘要）。\n\n**纯解码器架构（Decoder-only）**，也称为「Causal Decoder」或「自回归解码器」，是 GPT 系列采用的设计。它去掉了编码器和编码器-解码器注意力部分，只保留解码器堆叠。\n\n纯解码器的核心特征是**因果（Causal）掩码**：确保每个位置只能看到当前及之前的位置，不能看到未来的词。这使得模型只能做自回归生成——给定前缀，预测下一个词。\n\n这种架构适合 **输入输出是同一序列** 的任务，如文本补全、对话生成、代码生成。",
+        "prompt": "### 示例\n\n考虑翻译任务：「The cat sat on the mat because it was tired.」（因为累了，猫坐在垫子上。）\n\n对于 RNN，当模型翻译到「it」时，「it」指向「cat」的信息已经经过了多个时间步，很可能已经被稀释或扭曲。\n\n对于注意力机制，模型在翻译「it」时可以直接计算「it」与所有词的注意力权重，清晰地看到「it」与「cat」的关联度最高。这种直接建立的长距离关联学习，是 RNN 难以企及的。\n\n### 易错点\n\n- **误以为注意力机制是 RNN 的替代品**：实际上，注意力机制是一种「可学习的加权聚合」思想，它可以与 RNN 结合（注意力用于聚合 RNN 隐藏状态），也可以完全替代 RNN 的序列传递角色（Transformer）。\n- **混淆「注意力」与「记忆」**：注意力机制学习的不是存储和检索，而是根据当前上下文动态决定信息聚合权重。\n\n## 2.2 编码器-解码器架构与纯解码器架构\n\n### 概念解释\n\n理解 Transformer 的架构变体，需要先区分两种核心设计模式。\n\n**编码器-解码器架构（Encoder-Decoder）** 是 original Transformer（Vaswani et al., 2017）采用的设计，也称为「Encoder-only + Decoder-only」模式：\n\n- **编码器**由多个相同的层堆叠而成，每层包含自注意力子层和前馈网络子层。编码器的自注意力是**双向**的——每个位置可以看到序列中的所有位置，包括自身和后续位置。\n- **解码器**同样由多个相同的层堆叠而成，但每个解码器层包含三个子层：掩码自注意力（Masked Self-Attention）、编码器-解码器注意力（Cross-Attention）、前馈网络。掩码自注意力确保解码器只能看到当前位置及之前的内容；编码器-解码器注意力允许解码器在生成每个词时「查询」编码器的输出。\n\n这种架构适合 **输入和输出是不同序列** 的任务，如机器翻译（源语言→目标语言）、文本摘要（原文→摘要）。\n\n**纯解码器架构（Decoder-only）**，也称为「Causal Decoder」或「自回归解码器」，是 GPT 系列采用的设计。它去掉了编码器和编码器-解码器注意力部分，只保留解码器堆叠。\n\n纯解码器的核心特征是**因果（Causal）掩码**：确保每个位置只能看到当前及之前的位置，不能看到未来的词。这使得模型只能做自回归生成——给定前缀，预测下一个词。\n\n这种架构适合 **输入输出是同一序列** 的任务，如文本补全、对话生成、代码生成。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s4",
+        "title": "对比分析",
+        "kind": "bullets",
+        "h": "对比分析",
+        "sub": "",
+        "body": "### 对比分析\n\n| 特性 | 编码器-解码器 | 纯解码器 |\n|------|--------------|----------|\n| 注意力范围 | 编码器双向，解码器因果+交叉 | 纯因果 |\n| 典型模型 | T5、BART、BLEU | GPT 系列、LLaMA |\n| 适用场景 | 序列到序列转换 | 文本补全、对话 |\n| 计算量 | 两部分堆叠 | 单一堆叠 |\n\n在后续的课程中，当我们构建自己的语言模型时，会采用纯解码器架构，因为它更简洁高效，且可以通过大规模预训练直接用于各种生成任务。\n\n### 易错点\n\n- **混淆「双向注意力」与「双向编码」**：编码器的双向自注意力允许看到上下文，但「双向」不意味着解码器的输出会反向传播到编码器。两者仍是独立的组件。\n- **认为纯解码器无法做理解任务**：虽然纯解码器主要用于生成，但通过预训练阶段的「预测下一个词」任务，模型同样学会了理解语言规律，只是输出形式是继续生成文本。\n- **忽略掩码的因果性质**：在代码实现中，掩码机制至关重要——如果忘记或错误地应用因果掩码，模型在训练时就能「偷看」正确答案，导致训练和推理行为不一致。\n\n## 2.3 Self-Attention 的 Query-Key-Value 计算\n\n### 概念解释\n\n自注意力（Self-Attention）是 Transformer 的核心组件。它的核心问题是：**如何根据一个词在特定上下文中的含义，决定它应该从其他词获取多少信息？**\n\nQuery-Key-Value（QKV）机制是解决这个问题的方法论：\n\n- **Query（查询）**：代表当前词的「需求」——我需要什么样的信息？每个输入词都会生成一个 Query 向量，表示「我想从其他词那里获取什么」。\n- **Key（键）**：代表每个词的「自我介绍」——我有什么信息？每个输入词都会生成一个 Key 向量，表示「我能提供什么样的信息」。\n- **Value（值）**：代表每个词的「实际内容」——信息本身是什么？每个输入词都会生成一个 Value 向量，表示「如果被选中，我真正要传递的内容」。\n\n计算流程如下：\n\n1. **生成 QKV**：对于输入序列中的每个词 $x_i$，通过三个独立的线性变换生成 $q_i = W_Q x_i$、$k_i = W_K x_i$、$v_i = W_V x_i$。\n2. **计算相似度**：用当前词的 Query 与所有词的 Key 做点积，得到注意力分数 $\\text{score}(q_i, k_j) = q_i \\cdot k_j$。\n3. **归一化权重**：对分数应用 softmax，得到注意力权重 $\\alpha_{ij} = \\text{softmax}(\\text{score}(q_i, k_j))$。\n4. **加权聚合**：用注意力权重对所有词的 Value 加权求和，得到当前词的输出 $o_i = \\sum_j \\alpha_{ij} v_j$。\n\n矩阵形式下，如果输入矩阵为 $X \\in \\mathbb{R}^{n \\times d_{\\text{model}}}$，则：\n\n$$\nQ = X W_Q,\\quad K = X W_K,\\quad V = X W_V\n$$\n\n$$\n\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{Q K^T}{\\sqrt{d_k}}\\right) V\n$$\n\n你马上会在本课项目中实现这个公式——所有的 Transformer 代码都从这里开始。",
+        "prompt": "### 对比分析\n\n| 特性 | 编码器-解码器 | 纯解码器 |\n|------|--------------|----------|\n| 注意力范围 | 编码器双向，解码器因果+交叉 | 纯因果 |\n| 典型模型 | T5、BART、BLEU | GPT 系列、LLaMA |\n| 适用场景 | 序列到序列转换 | 文本补全、对话 |\n| 计算量 | 两部分堆叠 | 单一堆叠 |\n\n在后续的课程中，当我们构建自己的语言模型时，会采用纯解码器架构，因为它更简洁高效，且可以通过大规模预训练直接用于各种生成任务。\n\n### 易错点\n\n- **混淆「双向注意力」与「双向编码」**：编码器的双向自注意力允许看到上下文，但「双向」不意味着解码器的输出会反向传播到编码器。两者仍是独立的组件。\n- **认为纯解码器无法做理解任务**：虽然纯解码器主要用于生成，但通过预训练阶段的「预测下一个词」任务，模型同样学会了理解语言规律，只是输出形式是继续生成文本。\n- **忽略掩码的因果性质**：在代码实现中，掩码机制至关重要——如果忘记或错误地应用因果掩码，模型在训练时就能「偷看」正确答案，导致训练和推理行为不一致。\n\n## 2.3 Self-Attention 的 Query-Key-Value 计算\n\n### 概念解释\n\n自注意力（Self-Attention）是 Transformer 的核心组件。它的核心问题是：**如何根据一个词在特定上下文中的含义，决定它应该从其他词获取多少信息？**\n\nQuery-Key-Value（QKV）机制是解决这个问题的方法论：\n\n- **Query（查询）**：代表当前词的「需求」——我需要什么样的信息？每个输入词都会生成一个 Query 向量，表示「我想从其他词那里获取什么」。\n- **Key（键）**：代表每个词的「自我介绍」——我有什么信息？每个输入词都会生成一个 Key 向量，表示「我能提供什么样的信息」。\n- **Value（值）**：代表每个词的「实际内容」——信息本身是什么？每个输入词都会生成一个 Value 向量，表示「如果被选中，我真正要传递的内容」。\n\n计算流程如下：\n\n1. **生成 QKV**：对于输入序列中的每个词 $x_i$，通过三个独立的线性变换生成 $q_i = W_Q x_i$、$k_i = W_K x_i$、$v_i = W_V x_i$。\n2. **计算相似度**：用当前词的 Query 与所有词的 Key 做点积，得到注意力分数 $\\text{score}(q_i, k_j) = q_i \\cdot k_j$。\n3. **归一化权重**：对分数应用 softmax，得到注意力权重 $\\alpha_{ij} = \\text{softmax}(\\text{score}(q_i, k_j))$。\n4. **加权聚合**：用注意力权重对所有词的 Value 加权求和，得到当前词的输出 $o_i = \\sum_j \\alpha_{ij} v_j$。\n\n矩阵形式下，如果输入矩阵为 $X \\in \\mathbb{R}^{n \\times d_{\\text{model}}}$，则：\n\n$$\nQ = X W_Q,\\quad K = X W_K,\\quad V = X W_V\n$$\n\n$$\n\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{Q K^T}{\\sqrt{d_k}}\\right) V\n$$\n\n你马上会在本课项目中实现这个公式——所有的 Transformer 代码都从这里开始。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s5",
+        "title": "示例",
+        "kind": "code",
+        "h": "示例",
+        "sub": "",
+        "body": "### 示例\n\n示意代码（Python/NumPy 风格）：\n\n```python\nimport numpy as np\n\ndef self_attention(Q, K, V, mask=None):\n    \"\"\"\n    自注意力计算\n    \n    参数:\n        Q: 查询矩阵 (seq_len, d_k)\n        K: 键矩阵 (seq_len, d_k)\n        V: 值矩阵 (seq_len, d_v)\n        mask: 可选的掩码矩阵\n    返回:\n        输出矩阵 (seq_len, d_v)\n    \"\"\"\n    d_k = Q.shape[-1]\n    \n    # 步骤1：计算点积相似度\n    scores = np.matmul(Q, K.T)  # (seq_len, seq_len)\n    \n    # 步骤2：缩放\n    scores = scores / np.sqrt(d_k)\n    \n    # 步骤3：应用掩码（如果有）\n    if mask is not None:\n        scores = scores + mask\n    \n    # 步骤4：softmax 归一化\n    attention_weights = softmax(scores, axis=-1)\n    \n    # 步骤5：加权求和\n    output = np.matmul(attention_weights, V)\n    \n    return output\n\ndef softmax(x, axis=-1):\n    exp_x = np.exp(x - np.max(x, axis=axis, keepdims=True))\n    return exp_x / np.sum(exp_x, axis=axis, keepdims=True)\n```\n\n### 易错点\n\n- **维度混淆**：Q、K、V 的最后一个维度（$d_k$、$d_v$）可以不同，但实际实现中通常设为相同值（如 64）以简化计算。点积是在 Q 和 K 的最后一个维度上进行的。\n- **忽略掩码作用**：在解码器中，如果不用掩码遮住「未来」位置，训练时模型会看到正确答案。掩码通常是一个上三角为 $-\\infty$ 的矩阵，加到 softmax 前的分数上，使对应位置的注意力权重趋近于零。\n- **QKV 与 RNN 隐藏状态混淆**：RNN 的隐藏状态是序列的递归表示，QKV 则是基于内容动态计算的关联权重。QKV 不存储序列信息，而是根据当前上下文即时计算。\n\n## 2.4 Scaled Dot-Product Attention：缩放因子 √d_k 的理论推导\n\n### 概念解释\n\n在上一节的注意力计算中，有一个看似奇怪的除法：$\\frac{1}{\\sqrt{d_k}}$。这个缩放因子不是经验性的调参，而是有严格的数学推导。\n\n**问题根源：点积的方差随维度增长。**\n\n假设 $q$ 和 $k$ 的每个分量都是均值为 0、方差为 1 的独立随机变量。那么：\n\n- $q_i \\cdot k_i$（单个分量）的均值是 0，方差也是 1。\n- $q \\cdot k = \\sum_{i=1}^{d_k} q_i k_i$ 的均值是 0，但方差变为 $d_k$。\n\n这意味着当 $d_k$ 较大时，点积结果的绝对值会变大。如果不缩放，直接输入 softmax，大值会压倒其他值。\n\n**为什么 softmax 会因此崩溃？**\n\n考虑 softmax 函数。当输入值较大时，softmax 会趋向于将概率质量集中到最大的输入上。极端情况下，如果最大输入值远大于其他值，softmax 输出会接近 one-hot 分布。\n\n这会导致两个问题：\n\n- **梯度消失**：softmax 的梯度与 softmax 的输出成正比。如果输出接近 one-hot，梯度几乎为零，反向传播时梯度信号消失。\n- **Attention 退化为 hard attention**：模型只能关注到某一个位置，完全失去了「软加权」的意义，无法表达复杂的关系。\n\n**缩放因子的推导：**\n\n为了保持点积结果的方差稳定在 1，我们除以 $\\sqrt{d_k}$：\n\n$$\n\\text{Var}\\left(\\frac{q \\cdot k}{\\sqrt{d_k}}\\right) = \\frac{1}{d_k} \\cdot \\text{Var}(q \\cdot k) = \\frac{1}{d_k} \\cdot d_k = 1\n$$\n\n因此，$\\frac{1}{\\sqrt{d_k}}$ 使得缩放后的点积方差回归到 1，softmax 的输入保持合理的尺度，梯度稳定。\n\n这个细节在后续实现注意力层时至关重要——忘记缩放会导致大模型（$d_k$ 大）的训练极不稳定。\n\n### 易错点\n\n- **误以为缩放因子是超参数**：它是由方差推导出的确定值，不应该随意调整。如果缩放不当（过小或过大），都会导致梯度问题。\n- **忽略数值稳定性边界情况**：即使除以 $\\sqrt{d_k}$，在某些实现中点积仍可能过大。实践中通常会额外减去最大值再 exp——这在代码中体现为 `scores - scores.max()`，防止数值溢出。\n- **混淆「缩放」与「归一化」**：缩放只调整尺度，不改变分布形状。归一化（如 LayerNorm）会改变均值和方差，是不同的操作。\n\n> **进阶路标**：如果你想深入理解注意力机制的更多变体，可以了解「Multi-Head Attention」（多头注意力）——它通过并行多个 QKV 变换，让模型在不同的子空间学习不同的注意力模式。这将在后续课程中展开。",
+        "prompt": "### 示例\n\n示意代码（Python/NumPy 风格）：\n\n```python\nimport numpy as np\n\ndef self_attention(Q, K, V, mask=None):\n    \"\"\"\n    自注意力计算\n    \n    参数:\n        Q: 查询矩阵 (seq_len, d_k)\n        K: 键矩阵 (seq_len, d_k)\n        V: 值矩阵 (seq_len, d_v)\n        mask: 可选的掩码矩阵\n    返回:\n        输出矩阵 (seq_len, d_v)\n    \"\"\"\n    d_k = Q.shape[-1]\n    \n    # 步骤1：计算点积相似度\n    scores = np.matmul(Q, K.T)  # (seq_len, seq_len)\n    \n    # 步骤2：缩放\n    scores = scores / np.sqrt(d_k)\n    \n    # 步骤3：应用掩码（如果有）\n    if mask is not None:\n        scores = scores + mask\n    \n    # 步骤4：softmax 归一化\n    attention_weights = softmax(scores, axis=-1)\n    \n    # 步骤5：加权求和\n    output = np.matmul(attention_weights, V)\n    \n    return output\n\ndef softmax(x, axis=-1):\n    exp_x = np.exp(x - np.max(x, axis=axis, keepdims=True))\n    return exp_x / np.sum(exp_x, axis=axis, keepdims=True)\n```\n\n### 易错点\n\n- **维度混淆**：Q、K、V 的最后一个维度（$d_k$、$d_v$）可以不同，但实际实现中通常设为相同值（如 64）以简化计算。点积是在 Q 和 K 的最后一个维度上进行的。\n- **忽略掩码作用**：在解码器中，如果不用掩码遮住「未来」位置，训练时模型会看到正确答案。掩码通常是一个上三角为 $-\\infty$ 的矩阵，加到 softmax 前的分数上，使对应位置的注意力权重趋近于零。\n- **QKV 与 RNN 隐藏状态混淆**：RNN 的隐藏状态是序列的递归表示，QKV 则是基于内容动态计算的关联权重。QKV 不存储序列信息，而是根据当前上下文即时计算。\n\n## 2.4 Scaled Dot-Product Attention：缩放因子 √d_k 的理论推导\n\n### 概念解释\n\n在上一节的注意力计算中，有一个看似奇怪的除法：$\\frac{1}{\\sqrt{d_k}}$。这个缩放因子不是经验性的调参，而是有严格的数学推导。\n\n**问题根源：点积的方差随维度增长。**\n\n假设 $q$ 和 $k$ 的每个分量都是均值为 0、方差为 1 的独立随机变量。那么：\n\n- $q_i \\cdot k_i$（单个分量）的均值是 0，方差也是 1。\n- $q \\cdot k = \\sum_{i=1}^{d_k} q_i k_i$ 的均值是 0，但方差变为 $d_k$。\n\n这意味着当 $d_k$ 较大时，点积结果的绝对值会变大。如果不缩放，直接输入 softmax，大值会压倒其他值。\n\n**为什么 softmax 会因此崩溃？**\n\n考虑 softmax 函数。当输入值较大时，softmax 会趋向于将概率质量集中到最大的输入上。极端情况下，如果最大输入值远大于其他值，softmax 输出会接近 one-hot 分布。\n\n这会导致两个问题：\n\n- **梯度消失**：softmax 的梯度与 softmax 的输出成正比。如果输出接近 one-hot，梯度几乎为零，反向传播时梯度信号消失。\n- **Attention 退化为 hard attention**：模型只能关注到某一个位置，完全失去了「软加权」的意义，无法表达复杂的关系。\n\n**缩放因子的推导：**\n\n为了保持点积结果的方差稳定在 1，我们除以 $\\sqrt{d_k}$：\n\n$$\n\\text{Var}\\left(\\frac{q \\cdot k}{\\sqrt{d_k}}\\right) = \\frac{1}{d_k} \\cdot \\text{Var}(q \\cdot k) = \\frac{1}{d_k} \\cdot d_k = 1\n$$\n\n因此，$\\frac{1}{\\sqrt{d_k}}$ 使得缩放后的点积方差回归到 1，softmax 的输入保持合理的尺度，梯度稳定。\n\n这个细节在后续实现注意力层时至关重要——忘记缩放会导致大模型（$d_k$ 大）的训练极不稳定。\n\n### 易错点\n\n- **误以为缩放因子是超参数**：它是由方差推导出的确定值，不应该随意调整。如果缩放不当（过小或过大），都会导致梯度问题。\n- **忽略数值稳定性边界情况**：即使除以 $\\sqrt{d_k}$，在某些实现中点积仍可能过大。实践中通常会额外减去最大值再 exp——这在代码中体现为 `scores - scores.max()`，防止数值溢出。\n- **混淆「缩放」与「归一化」**：缩放只调整尺度，不改变分布形状。归一化（如 LayerNorm）会改变均值和方差，是不同的操作。\n\n> **进阶路标**：如果你想深入理解注意力机制的更多变体，可以了解「Multi-Head Attention」（多头注意力）——它通过并行多个 QKV 变换，让模型在不同的子空间学习不同的注意力模式。这将在后续课程中展开。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s6",
+        "title": "Q&A",
+        "kind": "cover",
+        "h": "Q&A",
+        "sub": "第 2 课 · Transformer 架构总览与自注意力机制",
+        "body": "Q&A\n\n第 2 课 · Transformer 架构总览与自注意力机制",
+        "prompt": "Q&A\n\n第 2 课 · Transformer 架构总览与自注意力机制",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      }
+    ],
+    "c3": [
+      {
+        "id": "s1",
+        "title": "第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "kind": "cover",
+        "h": "第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "sub": "从零到一构建大语言模型：代码驱动的LLM实战课",
+        "body": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "prompt": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s2",
+        "title": "3.1 原始语料清洗：质量是一切的基础",
+        "kind": "title-body",
+        "h": "3.1 原始语料清洗：质量是一切的基础",
+        "sub": "",
+        "body": "## 3.1 原始语料清洗：质量是一切的基础\n\n训练大语言模型的第一步，往往不是模型架构，而是数据的「基本面」。Garbage in, garbage out——如果语料中充斥着重复内容、错误编码和无关噪声，再精妙的模型架构也救不回来。数据清洗是整个流程中工程量最大、却又最容易被低估的一环。\n\n### 去重策略：精确匹配与模糊去重\n\n**概念解释**：去重的目标是消除数据中的冗余。最基础的方式是**精确去重**——对整条文本或固定长度的滑动窗口做 MD5/SHA 哈希，将哈希值相同的记录只保留一份。这种方法速度极快，适合处理数十 GB 级别的语料。但它的局限在于无法处理「近似重复」（比如只在句末多个句号）的情况。对于这种情况，**MinHash/SimHash 等模糊去重**技术通过将文本映射为签名向量，计算 Jaccard 相似度或海明距离来识别近似重复。",
+        "prompt": "## 3.1 原始语料清洗：质量是一切的基础\n\n训练大语言模型的第一步，往往不是模型架构，而是数据的「基本面」。Garbage in, garbage out——如果语料中充斥着重复内容、错误编码和无关噪声，再精妙的模型架构也救不回来。数据清洗是整个流程中工程量最大、却又最容易被低估的一环。\n\n### 去重策略：精确匹配与模糊去重\n\n**概念解释**：去重的目标是消除数据中的冗余。最基础的方式是**精确去重**——对整条文本或固定长度的滑动窗口做 MD5/SHA 哈希，将哈希值相同的记录只保留一份。这种方法速度极快，适合处理数十 GB 级别的语料。但它的局限在于无法处理「近似重复」（比如只在句末多个句号）的情况。对于这种情况，**MinHash/SimHash 等模糊去重**技术通过将文本映射为签名向量，计算 Jaccard 相似度或海明距离来识别近似重复。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s3",
+        "title": "模糊去重可用 simhash-py 等库，思路相近：计算签名→分桶→在桶内比对",
+        "kind": "code",
+        "h": "模糊去重可用 simhash-py 等库，思路相近：计算签名→分桶→在桶内比对",
+        "sub": "",
+        "body": "**示例代码**：\n\n```python\nimport hashlib\n\ndef exact_dedup_by_hash(text: str, chunk_size: int = 128) -> str:\n    \"\"\"滑动窗口哈希精确去重：按固定长度切分文本并哈希\"\"\"\n    hash_set = set()\n    seen_chunks = 0\n\n    for i in range(0, len(text) - chunk_size + 1, chunk_size // 2):  # 步长为窗口一半以防漏检\n        chunk = text[i:i + chunk_size]\n        chunk_hash = hashlib.md5(chunk.encode('utf-8')).hexdigest()\n        if chunk_hash in hash_set:\n            seen_chunks += 1\n        hash_set.add(chunk_hash)\n\n    return None if seen_chunks > len(hash_set) * 0.8 else text  # 超过阈值判定为高重复\n\n# 模糊去重可用 simhash-py 等库，思路相近：计算签名→分桶→在桶内比对\n```\n\n**易错点**：去重粒度选得太粗（整篇文档）会漏掉大量段落级重复；选得太细（单字）又会让合法内容被误判。很多工程事故源于「去重阈值没对齐」——训练集和验证集用了不同的去重配置，导致数据分布偏移。建议对去重前后的数据量做统计报告（重复率、来源分布），作为数据质量的基线记录。",
+        "prompt": "**示例代码**：\n\n```python\nimport hashlib\n\ndef exact_dedup_by_hash(text: str, chunk_size: int = 128) -> str:\n    \"\"\"滑动窗口哈希精确去重：按固定长度切分文本并哈希\"\"\"\n    hash_set = set()\n    seen_chunks = 0\n\n    for i in range(0, len(text) - chunk_size + 1, chunk_size // 2):  # 步长为窗口一半以防漏检\n        chunk = text[i:i + chunk_size]\n        chunk_hash = hashlib.md5(chunk.encode('utf-8')).hexdigest()\n        if chunk_hash in hash_set:\n            seen_chunks += 1\n        hash_set.add(chunk_hash)\n\n    return None if seen_chunks > len(hash_set) * 0.8 else text  # 超过阈值判定为高重复\n\n# 模糊去重可用 simhash-py 等库，思路相近：计算签名→分桶→在桶内比对\n```\n\n**易错点**：去重粒度选得太粗（整篇文档）会漏掉大量段落级重复；选得太细（单字）又会让合法内容被误判。很多工程事故源于「去重阈值没对齐」——训练集和验证集用了不同的去重配置，导致数据分布偏移。建议对去重前后的数据量做统计报告（重复率、来源分布），作为数据质量的基线记录。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s4",
+        "title": "格式标准化与噪声过滤",
+        "kind": "bullets",
+        "h": "格式标准化与噪声过滤",
+        "sub": "",
+        "body": "### 格式标准化与噪声过滤\n\n**概念解释**：原始语料来源五花八门：网页爬取数据往往混有 HTML 标签和广告脚本，社交媒体数据充满 emoji 和特殊符号，电子书可能有扫描 OCR 错误。格式标准化的核心是将异构数据转化为统一的纯文本格式，同时过滤掉质量明显低下的内容。\n\n**常见处理步骤**：\n\n1. **编码统一**：将 GBK、Latin-1 等非 UTF-8 编码的文本统一转换，超出 Unicode 范围的单字符替换为占位符。\n2. **HTML/标记清除**：用正则或 BeautifulSoup 剥离标签，但要注意保留 Markdown 等格式语义的合理部分。\n3. **长度过滤**：极短文本（少于 20 字符）可能是片段噪声；极长文本（超过几万字符）可能包含非结构化内容，需根据场景决定截断或拆分。\n4. **统计异常过滤**：统计词长分布、字符分布，超出统计意义下显著偏离预期的样本标记为可疑。",
+        "prompt": "### 格式标准化与噪声过滤\n\n**概念解释**：原始语料来源五花八门：网页爬取数据往往混有 HTML 标签和广告脚本，社交媒体数据充满 emoji 和特殊符号，电子书可能有扫描 OCR 错误。格式标准化的核心是将异构数据转化为统一的纯文本格式，同时过滤掉质量明显低下的内容。\n\n**常见处理步骤**：\n\n1. **编码统一**：将 GBK、Latin-1 等非 UTF-8 编码的文本统一转换，超出 Unicode 范围的单字符替换为占位符。\n2. **HTML/标记清除**：用正则或 BeautifulSoup 剥离标签，但要注意保留 Markdown 等格式语义的合理部分。\n3. **长度过滤**：极短文本（少于 20 字符）可能是片段噪声；极长文本（超过几万字符）可能包含非结构化内容，需根据场景决定截断或拆分。\n4. **统计异常过滤**：统计词长分布、字符分布，超出统计意义下显著偏离预期的样本标记为可疑。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s5",
+        "title": "示例代码：",
+        "kind": "code",
+        "h": "示例代码：",
+        "sub": "",
+        "body": "**示例代码**：\n\n```python\nimport re\n\ndef normalize_html(text: str) -> str:\n    # 移除 HTML 标签但尝试保留其中纯文本内容\n    # 先尝试提取 body 类标签内的内容\n    body_match = re.search(r'<body[^>]*>(.*?)</body>', text, re.DOTALL | re.IGNORECASE)\n    content = body_match.group(1) if body_match else text\n\n    # 通用标签剥离：script、style、nav 等非内容区域直接丢弃\n    for tag in ['script', 'style', 'nav', 'footer', 'header']:\n        content = re.sub(rf'<{tag}[^>]*>.*?</{tag}>', '', content, flags=re.DOTALL | re.IGNORECASE)\n\n    # 合并空白字符，保留换行语义\n    text = re.sub(r'<br\\s*/?>', '\\n', content, flags=re.IGNORECASE)\n    text = re.sub(r'</p>', '\\n\\n', text, flags=re.IGNORECASE)\n    text = re.sub(r'<[^>]+>', '', text)  # 剩余标签全部移除\n    text = re.sub(r'\\n{3,}', '\\n\\n', text)  # 超过两个连续换行合并\n\n    return text.strip()\n\ndef quality_filter(text: str, min_len: int = 50, max_len: int = 50000) -> bool:\n    \"\"\"质量过滤：长度、字符分布、可读性\"\"\"\n    if len(text) < min_len or len(text) > max_len:\n        return False\n    # 过滤掉超过 30% 为特殊符号的文本\n    special_ratio = sum(1 for c in text if not c.isalnum() and c not in ' \\n\\t') / max(len(text), 1)\n    if special_ratio > 0.3:\n        return False\n    return True\n```\n\n**易错点**：标准化过程中容易「过度清洗」——把 Markdown 代码块中的 `<`、`>` 等符号替换掉，导致代码语料失效。建议对不同类型内容（通用文本、代码、数学公式）分别设计清洗规则，而不是用同一套管线处理所有数据。此外，中文文本需要额外处理全角/半角转换、繁简转换等细节。",
+        "prompt": "**示例代码**：\n\n```python\nimport re\n\ndef normalize_html(text: str) -> str:\n    # 移除 HTML 标签但尝试保留其中纯文本内容\n    # 先尝试提取 body 类标签内的内容\n    body_match = re.search(r'<body[^>]*>(.*?)</body>', text, re.DOTALL | re.IGNORECASE)\n    content = body_match.group(1) if body_match else text\n\n    # 通用标签剥离：script、style、nav 等非内容区域直接丢弃\n    for tag in ['script', 'style', 'nav', 'footer', 'header']:\n        content = re.sub(rf'<{tag}[^>]*>.*?</{tag}>', '', content, flags=re.DOTALL | re.IGNORECASE)\n\n    # 合并空白字符，保留换行语义\n    text = re.sub(r'<br\\s*/?>', '\\n', content, flags=re.IGNORECASE)\n    text = re.sub(r'</p>', '\\n\\n', text, flags=re.IGNORECASE)\n    text = re.sub(r'<[^>]+>', '', text)  # 剩余标签全部移除\n    text = re.sub(r'\\n{3,}', '\\n\\n', text)  # 超过两个连续换行合并\n\n    return text.strip()\n\ndef quality_filter(text: str, min_len: int = 50, max_len: int = 50000) -> bool:\n    \"\"\"质量过滤：长度、字符分布、可读性\"\"\"\n    if len(text) < min_len or len(text) > max_len:\n        return False\n    # 过滤掉超过 30% 为特殊符号的文本\n    special_ratio = sum(1 for c in text if not c.isalnum() and c not in ' \\n\\t') / max(len(text), 1)\n    if special_ratio > 0.3:\n        return False\n    return True\n```\n\n**易错点**：标准化过程中容易「过度清洗」——把 Markdown 代码块中的 `<`、`>` 等符号替换掉，导致代码语料失效。建议对不同类型内容（通用文本、代码、数学公式）分别设计清洗规则，而不是用同一套管线处理所有数据。此外，中文文本需要额外处理全角/半角转换、繁简转换等细节。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s6",
+        "title": "3.2 分词器原理：从词到子词的范式转变",
+        "kind": "title-body",
+        "h": "3.2 分词器原理：从词到子词的范式转变",
+        "sub": "",
+        "body": "## 3.2 分词器原理：从词到子词的范式转变\n\n分词（Tokenization）将连续的字符序列切分为模型可处理的离散单元。它既决定了模型的「词汇分辨率」，也直接影响序列长度和计算成本。\n\n### 词级别 vs 子词级别：为何必须走向子词\n\n**概念解释**：**词级别（Word-level）分词**将每个独立英文单词作为一个 token，中文则按词切分。它的优势是语义清晰、可解释性强，但致命缺陷是词汇表巨大（英语语料中不重复词数轻易超过十万），且无法处理未登录词（OOV）——一旦遇到训练时未见过的单词，模型只能用一个通用 `<UNK>` 符号替代，信息完全丢失。\n\n**子词级别（Subword-level）分词**的核心理念是：语言的最小意义单元不一定是完整单词，而可以是常见的字符组合（如 `ing`、`un`、`官`）。它通过统计学习方法让词汇表自动学习到「既不太大、也不太小」的切分粒度。常见的子词方法包括 BPE（Byte Pair Encoding）、WordPiece（BERT 使用）和 SentencePiece（可处理多语言混合，无需空格分词）。\n\n**词汇表设计的影响**：词汇表大小（vocab size）是一个关键的超参。通常 32000~50000 是 LLM 的常见选择。若 vocab 过小，每个 token 承载的平均信息量更高，序列更短，但分词覆盖不足会导致 OOV 增多；若 vocab 过大，embedding 矩阵参数量显著增加（V × d），并且小样本场景下每个词的出现频次降低，embedding 质量下降。",
+        "prompt": "## 3.2 分词器原理：从词到子词的范式转变\n\n分词（Tokenization）将连续的字符序列切分为模型可处理的离散单元。它既决定了模型的「词汇分辨率」，也直接影响序列长度和计算成本。\n\n### 词级别 vs 子词级别：为何必须走向子词\n\n**概念解释**：**词级别（Word-level）分词**将每个独立英文单词作为一个 token，中文则按词切分。它的优势是语义清晰、可解释性强，但致命缺陷是词汇表巨大（英语语料中不重复词数轻易超过十万），且无法处理未登录词（OOV）——一旦遇到训练时未见过的单词，模型只能用一个通用 `<UNK>` 符号替代，信息完全丢失。\n\n**子词级别（Subword-level）分词**的核心理念是：语言的最小意义单元不一定是完整单词，而可以是常见的字符组合（如 `ing`、`un`、`官`）。它通过统计学习方法让词汇表自动学习到「既不太大、也不太小」的切分粒度。常见的子词方法包括 BPE（Byte Pair Encoding）、WordPiece（BERT 使用）和 SentencePiece（可处理多语言混合，无需空格分词）。\n\n**词汇表设计的影响**：词汇表大小（vocab size）是一个关键的超参。通常 32000~50000 是 LLM 的常见选择。若 vocab 过小，每个 token 承载的平均信息量更高，序列更短，但分词覆盖不足会导致 OOV 增多；若 vocab 过大，embedding 矩阵参数量显著增加（V × d），并且小样本场景下每个词的出现频次降低，embedding 质量下降。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s7",
+        "title": "示例：",
+        "kind": "code",
+        "h": "示例：",
+        "sub": "",
+        "body": "**示例**：\n\n```\n词级别分词：\n\"unhappiness\" → [<UNK>]  # 未登录词，直接丢失\n\"going\" → [\"going\"]       # 作为一个整体\n\nBPE 分词：\n\"unhappiness\" → [\"un\", \"happiness\"]   # un 是常见前缀，happiness 是常见词\n\"going\" → [\"go\", \"ing\"]               # ing 是常见后缀\n```\n\n**易错点**：中文分词容易陷入「简单粗暴按字切分」的陷阱。按字分词虽然避免了词表覆盖问题，但序列长度会爆炸（一个中文句子可能被切成 40-60 个 token，而按词或子词切分通常只需要 15-25 个）。中文 BPE 训练时，通常在原始字符级别之上通过合并统计来构建子词单元，所以不需要预先做分词预处理。SentencePiece 库默认对所有字符（包含中文）做 Unicode 编码后再 BPE，是目前处理多语言融合语料的推荐方案。",
+        "prompt": "**示例**：\n\n```\n词级别分词：\n\"unhappiness\" → [<UNK>]  # 未登录词，直接丢失\n\"going\" → [\"going\"]       # 作为一个整体\n\nBPE 分词：\n\"unhappiness\" → [\"un\", \"happiness\"]   # un 是常见前缀，happiness 是常见词\n\"going\" → [\"go\", \"ing\"]               # ing 是常见后缀\n```\n\n**易错点**：中文分词容易陷入「简单粗暴按字切分」的陷阱。按字分词虽然避免了词表覆盖问题，但序列长度会爆炸（一个中文句子可能被切成 40-60 个 token，而按词或子词切分通常只需要 15-25 个）。中文 BPE 训练时，通常在原始字符级别之上通过合并统计来构建子词单元，所以不需要预先做分词预处理。SentencePiece 库默认对所有字符（包含中文）做 Unicode 编码后再 BPE，是目前处理多语言融合语料的推荐方案。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s8",
+        "title": "3.3 BPE 算法详解：从词频统计到合并规则",
+        "kind": "bullets",
+        "h": "3.3 BPE 算法详解：从词频统计到合并规则",
+        "sub": "",
+        "body": "## 3.3 BPE 算法详解：从词频统计到合并规则\n\nBPE（Byte Pair Encoding，字节对编码）是一种基于贪心策略的子词分词算法，最初用于数据压缩，后被引入 NLP 领域。它的工作原理清晰、实现简洁，是理解所有现代 Tokenizer 的基础。\n\n### BPE 的训练过程：四步走\n\n**概念解释**：BPE 的训练本质是一个「迭代合并高频字符对」的过程。给定语料库后，算法执行以下步骤：\n\n1. **词频统计**：将语料中每个单词按字符拆分为单元序列（末尾加 `</w>` 表示词尾），统计每个单词的出现次数。\n2. **构建基础词汇表**：初始词汇 = 所有单字符 + `</w>` 标记。\n3. **迭代合并**：统计所有相邻单元对（如 `\"t\"+\"o\"`、`\"o\"+\"p\"`) 的出现频率；每次选出频率最高的一对，将其合并为一个新单元（如 `\"to\"`）；将新单元加入词汇表；重复上述过程直到达到目标词汇表大小。\n4. **编码与解码**：编码时，将单词从左到右贪心地匹配最长可识别的单元；解码时，将所有子词拼接，按 `</w>` 恢复词边界（词内无空格）。",
+        "prompt": "## 3.3 BPE 算法详解：从词频统计到合并规则\n\nBPE（Byte Pair Encoding，字节对编码）是一种基于贪心策略的子词分词算法，最初用于数据压缩，后被引入 NLP 领域。它的工作原理清晰、实现简洁，是理解所有现代 Tokenizer 的基础。\n\n### BPE 的训练过程：四步走\n\n**概念解释**：BPE 的训练本质是一个「迭代合并高频字符对」的过程。给定语料库后，算法执行以下步骤：\n\n1. **词频统计**：将语料中每个单词按字符拆分为单元序列（末尾加 `</w>` 表示词尾），统计每个单词的出现次数。\n2. **构建基础词汇表**：初始词汇 = 所有单字符 + `</w>` 标记。\n3. **迭代合并**：统计所有相邻单元对（如 `\"t\"+\"o\"`、`\"o\"+\"p\"`) 的出现频率；每次选出频率最高的一对，将其合并为一个新单元（如 `\"to\"`）；将新单元加入词汇表；重复上述过程直到达到目标词汇表大小。\n4. **编码与解码**：编码时，将单词从左到右贪心地匹配最长可识别的单元；解码时，将所有子词拼接，按 `</w>` 恢复词边界（词内无空格）。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s9",
+        "title": "示例：",
+        "kind": "code",
+        "h": "示例：",
+        "sub": "",
+        "body": "**示例**：\n\n```\n语料：\n\"low\" (5次), \"lower\" (2次), \"lowest\" (2次), \"best\" (3次)\n\nStep 1: 词频拆分\n\"l o w </w>\" ×5, \"l o w e r </w>\" ×2, \"l o w e s t </w>\" ×2, \"b e s t </w>\" ×3\n\nStep 2: 统计相邻对频率\n\"o\"+\"w\": 9次（最高） → 合并为 \"ow\"\n\"e\"+\"s\": 4次 → 合并为 \"es\"\n\"e\"+\"r\": 2次 → 合并为 \"er\"\n\nStep 3: 更新词汇表后继续合并\n\"ow\"+\"e\": 继续合并...\n\n最终词汇表可能包含：l, o, w, er, ow, es, t, </w>, b, ...\n编码结果：\n\"low\" → [l, ow, </w>]\n\"lower\" → [l, ow, er, </w>]\n```",
+        "prompt": "**示例**：\n\n```\n语料：\n\"low\" (5次), \"lower\" (2次), \"lowest\" (2次), \"best\" (3次)\n\nStep 1: 词频拆分\n\"l o w </w>\" ×5, \"l o w e r </w>\" ×2, \"l o w e s t </w>\" ×2, \"b e s t </w>\" ×3\n\nStep 2: 统计相邻对频率\n\"o\"+\"w\": 9次（最高） → 合并为 \"ow\"\n\"e\"+\"s\": 4次 → 合并为 \"es\"\n\"e\"+\"r\": 2次 → 合并为 \"er\"\n\nStep 3: 更新词汇表后继续合并\n\"ow\"+\"e\": 继续合并...\n\n最终词汇表可能包含：l, o, w, er, ow, es, t, </w>, b, ...\n编码结果：\n\"low\" → [l, ow, </w>]\n\"lower\" → [l, ow, er, </w>]\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s10",
+        "title": "使用示例：实际项目中推荐直接使用 tokenizers 库（Rust 实现，高性",
+        "kind": "code",
+        "h": "使用示例：实际项目中推荐直接使用 tokenizers 库（Rust 实现，高性",
+        "sub": "",
+        "body": "**示例代码（简化实现）**：\n\n```python\nfrom collections import Counter, defaultdict\n\ndef train_bpe(corpus: list[str], vocab_size: int) -> dict[str, int]:\n    \"\"\"简化的 BPE 训练过程\"\"\"\n    # Step 1: 词频拆分，初始化词汇表为所有字符\n    vocab = set()\n    word_freqs = Counter()\n    for text in corpus:\n        words = text.split()  # 假设空格分词后的词列表\n        for word in words:\n            vocab.update(word)\n            word_freqs[word] += 1\n\n    # 将每个词拆分为字符序列，末尾加 EOS\n    splits = {word: list(word) + ['</w>'] for word in word_freqs}\n\n    # Step 2: 迭代合并\n    while len(vocab) < vocab_size:\n        pair_freqs = Counter()\n        for word, chars in splits.items():\n            # 统计相邻对频率\n            for i in range(len(chars) - 1):\n                pair = (chars[i], chars[i + 1])\n                pair_freqs[pair] += word_freqs[word]\n\n        if not pair_freqs:\n            break\n        # 选取频率最高的 pair\n        best_pair = pair_freqs.most_common(1)[0][0]\n        vocab.add(''.join(best_pair))\n\n        # 更新 splits：合并所有该 pair\n        new_splits = {}\n        for word, chars in splits.items():\n            new_chars = []\n            i = 0\n            while i < len(chars):\n                if i < len(chars) - 1 and (chars[i], chars[i + 1]) == best_pair:\n                    new_chars.append(''.join(best_pair))\n                    i += 2\n                else:\n                    new_chars.append(chars[i])\n                    i += 1\n            new_splits[word] = new_chars\n        splits = new_splits\n\n    return vocab\n\ndef encode_bpe(text: str, merges: list[tuple]) -> list[str]:\n    \"\"\"给定合并规则列表，对文本进行 BPE 编码\"\"\"\n    tokens = list(text) + ['</w>']\n    for merge_rule in merges:\n        new_tokens = []\n        i = 0\n        while i < len(tokens):\n            if i < len(tokens) - 1 and (tokens[i], tokens[i + 1]) == merge_rule:\n                new_tokens.append(''.join(merge_rule))\n                i += 2\n            else:\n                new_tokens.append(tokens[i])\n                i += 1\n        tokens = new_tokens\n    return tokens\n\n# 使用示例：实际项目中推荐直接使用 tokenizers 库（Rust 实现，高性能）\n# from tokenizers import Tokenizer, models, trainers\n# tokenizer = Tokenizer(models.BPE())\n# trainer = trainers.BpeTrainer(vocab_size=50000, min_frequency=2)\n```\n\n**易错点**：BPE 训练后生成的词汇表是无序的「集合」，真正的编码顺序由合并规则文件（`merges.txt`）决定——每行描述一次合并操作，文件中的行顺序即合并的先后顺序。编码时必须严格按照这个顺序贪心匹配，否则结果不一致。另一个常见错误是在编码前未将词汇表按长度从长到短排序，导致短词优先匹配而「吃掉」本该属于长词前缀的部分。实际使用中推荐直接调用 `transformers` 或 `tokenizers` 库的高层 API，而非从零实现。",
+        "prompt": "**示例代码（简化实现）**：\n\n```python\nfrom collections import Counter, defaultdict\n\ndef train_bpe(corpus: list[str], vocab_size: int) -> dict[str, int]:\n    \"\"\"简化的 BPE 训练过程\"\"\"\n    # Step 1: 词频拆分，初始化词汇表为所有字符\n    vocab = set()\n    word_freqs = Counter()\n    for text in corpus:\n        words = text.split()  # 假设空格分词后的词列表\n        for word in words:\n            vocab.update(word)\n            word_freqs[word] += 1\n\n    # 将每个词拆分为字符序列，末尾加 EOS\n    splits = {word: list(word) + ['</w>'] for word in word_freqs}\n\n    # Step 2: 迭代合并\n    while len(vocab) < vocab_size:\n        pair_freqs = Counter()\n        for word, chars in splits.items():\n            # 统计相邻对频率\n            for i in range(len(chars) - 1):\n                pair = (chars[i], chars[i + 1])\n                pair_freqs[pair] += word_freqs[word]\n\n        if not pair_freqs:\n            break\n        # 选取频率最高的 pair\n        best_pair = pair_freqs.most_common(1)[0][0]\n        vocab.add(''.join(best_pair))\n\n        # 更新 splits：合并所有该 pair\n        new_splits = {}\n        for word, chars in splits.items():\n            new_chars = []\n            i = 0\n            while i < len(chars):\n                if i < len(chars) - 1 and (chars[i], chars[i + 1]) == best_pair:\n                    new_chars.append(''.join(best_pair))\n                    i += 2\n                else:\n                    new_chars.append(chars[i])\n                    i += 1\n            new_splits[word] = new_chars\n        splits = new_splits\n\n    return vocab\n\ndef encode_bpe(text: str, merges: list[tuple]) -> list[str]:\n    \"\"\"给定合并规则列表，对文本进行 BPE 编码\"\"\"\n    tokens = list(text) + ['</w>']\n    for merge_rule in merges:\n        new_tokens = []\n        i = 0\n        while i < len(tokens):\n            if i < len(tokens) - 1 and (tokens[i], tokens[i + 1]) == merge_rule:\n                new_tokens.append(''.join(merge_rule))\n                i += 2\n            else:\n                new_tokens.append(tokens[i])\n                i += 1\n        tokens = new_tokens\n    return tokens\n\n# 使用示例：实际项目中推荐直接使用 tokenizers 库（Rust 实现，高性能）\n# from tokenizers import Tokenizer, models, trainers\n# tokenizer = Tokenizer(models.BPE())\n# trainer = trainers.BpeTrainer(vocab_size=50000, min_frequency=2)\n```\n\n**易错点**：BPE 训练后生成的词汇表是无序的「集合」，真正的编码顺序由合并规则文件（`merges.txt`）决定——每行描述一次合并操作，文件中的行顺序即合并的先后顺序。编码时必须严格按照这个顺序贪心匹配，否则结果不一致。另一个常见错误是在编码前未将词汇表按长度从长到短排序，导致短词优先匹配而「吃掉」本该属于长词前缀的部分。实际使用中推荐直接调用 `transformers` 或 `tokenizers` 库的高层 API，而非从零实现。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s11",
+        "title": "3.4 PyTorch DataLoader 实战：高效数据流水线",
+        "kind": "title-body",
+        "h": "3.4 PyTorch DataLoader 实战：高效数据流水线",
+        "sub": "",
+        "body": "## 3.4 PyTorch DataLoader 实战：高效数据流水线\n\n模型训练是数据吞吐的密集型任务。PyTorch 的 `Dataset` + `DataLoader` 机制是构建高效数据流水线的标准方案，理解其内部工作原理对避免训练瓶颈至关重要。\n\n### Dataset 与 __getitem__ 的惰性设计\n\n**概念解释**：PyTorch 要求自定义 Dataset 实现两个方法：`__len__` 返回数据集大小，`__getitem__` 按索引返回单条样本。关键设计原则是**惰性加载（lazy loading）**——`__getitem__` 中不应做完整的预处理（如实时解码、实时分词），而应只做低成本的数据读取（文件指针偏移、内存反序列化），把复杂预处理留给 `collate_fn` 或在 `__getitem__` 中做有缓存的预处理。\n\n对于 LLM 训练，典型做法是将预处理好的数据序列存储为 `.bin` 格式的 NumPy array 或 memory-mapped file，运行时直接按索引切片读取，避免每次都解析原始文本。",
+        "prompt": "## 3.4 PyTorch DataLoader 实战：高效数据流水线\n\n模型训练是数据吞吐的密集型任务。PyTorch 的 `Dataset` + `DataLoader` 机制是构建高效数据流水线的标准方案，理解其内部工作原理对避免训练瓶颈至关重要。\n\n### Dataset 与 __getitem__ 的惰性设计\n\n**概念解释**：PyTorch 要求自定义 Dataset 实现两个方法：`__len__` 返回数据集大小，`__getitem__` 按索引返回单条样本。关键设计原则是**惰性加载（lazy loading）**——`__getitem__` 中不应做完整的预处理（如实时解码、实时分词），而应只做低成本的数据读取（文件指针偏移、内存反序列化），把复杂预处理留给 `collate_fn` 或在 `__getitem__` 中做有缓存的预处理。\n\n对于 LLM 训练，典型做法是将预处理好的数据序列存储为 `.bin` 格式的 NumPy array 或 memory-mapped file，运行时直接按索引切片读取，避免每次都解析原始文本。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s12",
+        "title": "示例代码：",
+        "kind": "code",
+        "h": "示例代码：",
+        "sub": "",
+        "body": "**示例代码**：\n\n```python\nimport numpy as np\nimport torch\nfrom torch.utils.data import Dataset\n\nclass LMTextDataset(Dataset):\n    \"\"\"内存映射的 LLM 预训练数据集\"\"\"\n\n    def __init__(self, data_path: str, seq_len: int = 2048):\n        # 使用 memory-mapped 避免将整个数据加载到内存\n        self.data = np.memmap(data_path, dtype=np.uint32, mode='r')\n        self.seq_len = seq_len\n\n    def __len__(self):\n        # 有效样本数 = 总token数 - 每个样本需要的长度\n        return len(self.data) - self.seq_len\n\n    def __getitem__(self, idx: int) -> dict[str, torch.Tensor]:\n        \"\"\"\n        返回 input_ids 和 labels，GPT 风格训练中 labels = input_ids shifted\n        实际实现可随机选取起始位置而非固定对齐\n        \"\"\"\n        input_ids = torch.from_numpy(\n            self.data[idx:idx + self.seq_len].astype(np.int64)\n        )\n        labels = input_ids.clone()  # 因果语言模型：标签即为输入\n        return {\n            'input_ids': input_ids,\n            'labels': labels\n        }\n```",
+        "prompt": "**示例代码**：\n\n```python\nimport numpy as np\nimport torch\nfrom torch.utils.data import Dataset\n\nclass LMTextDataset(Dataset):\n    \"\"\"内存映射的 LLM 预训练数据集\"\"\"\n\n    def __init__(self, data_path: str, seq_len: int = 2048):\n        # 使用 memory-mapped 避免将整个数据加载到内存\n        self.data = np.memmap(data_path, dtype=np.uint32, mode='r')\n        self.seq_len = seq_len\n\n    def __len__(self):\n        # 有效样本数 = 总token数 - 每个样本需要的长度\n        return len(self.data) - self.seq_len\n\n    def __getitem__(self, idx: int) -> dict[str, torch.Tensor]:\n        \"\"\"\n        返回 input_ids 和 labels，GPT 风格训练中 labels = input_ids shifted\n        实际实现可随机选取起始位置而非固定对齐\n        \"\"\"\n        input_ids = torch.from_numpy(\n            self.data[idx:idx + self.seq_len].astype(np.int64)\n        )\n        labels = input_ids.clone()  # 因果语言模型：标签即为输入\n        return {\n            'input_ids': input_ids,\n            'labels': labels\n        }\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s13",
+        "title": "collatefn 与自定义批处理",
+        "kind": "code",
+        "h": "collatefn 与自定义批处理",
+        "sub": "",
+        "body": "### collate_fn 与自定义批处理\n\n**概念解释**：`collate_fn` 是 DataLoader 在收集多个 `__getitem__` 结果后执行的回调函数。它的核心作用是：将不同长度的样本填充（padding）到同一长度，构造批次张量，并可在此处进行分词、标准化等批级预处理。默认的 `default_collate` 会将 tensor 堆叠、numpy 转为 tensor，但对于变长文本和特殊需求，需要自定义。\n\n**示例代码**：\n\n```python\nfrom torch.utils.data import DataLoader\n\ndef lm_collate_fn(batch: list[dict]) -> dict[str, torch.Tensor]:\n    \"\"\"语言模型批次整理函数\"\"\"\n    # 简单场景：所有样本长度已统一（在 Dataset 中处理过）\n    input_ids = torch.stack([item['input_ids'] for item in batch])\n    labels = torch.stack([item['labels'] for item in batch])\n    return {'input_ids': input_ids, 'labels': labels}\n\n# 配置 DataLoader\ndataloader = DataLoader(\n    dataset=LMTextDataset('./train.bin'),\n    batch_size=32,\n    shuffle=True,\n    num_workers=4,          # 多进程预取，核心参数\n    pin_memory=True,        # 将数据加载到 GPU pinned memory，加速传输\n    prefetch_factor=2,     # 每个 worker 预取多少批次\n    persistent_workers=True,  # 跨 epoch 保持 worker 进程，避免重启开销\n    drop_last=True          # 丢弃最后一个不完整批次，避免填充开销\n)\n```",
+        "prompt": "### collate_fn 与自定义批处理\n\n**概念解释**：`collate_fn` 是 DataLoader 在收集多个 `__getitem__` 结果后执行的回调函数。它的核心作用是：将不同长度的样本填充（padding）到同一长度，构造批次张量，并可在此处进行分词、标准化等批级预处理。默认的 `default_collate` 会将 tensor 堆叠、numpy 转为 tensor，但对于变长文本和特殊需求，需要自定义。\n\n**示例代码**：\n\n```python\nfrom torch.utils.data import DataLoader\n\ndef lm_collate_fn(batch: list[dict]) -> dict[str, torch.Tensor]:\n    \"\"\"语言模型批次整理函数\"\"\"\n    # 简单场景：所有样本长度已统一（在 Dataset 中处理过）\n    input_ids = torch.stack([item['input_ids'] for item in batch])\n    labels = torch.stack([item['labels'] for item in batch])\n    return {'input_ids': input_ids, 'labels': labels}\n\n# 配置 DataLoader\ndataloader = DataLoader(\n    dataset=LMTextDataset('./train.bin'),\n    batch_size=32,\n    shuffle=True,\n    num_workers=4,          # 多进程预取，核心参数\n    pin_memory=True,        # 将数据加载到 GPU pinned memory，加速传输\n    prefetch_factor=2,     # 每个 worker 预取多少批次\n    persistent_workers=True,  # 跨 epoch 保持 worker 进程，避免重启开销\n    drop_last=True          # 丢弃最后一个不完整批次，避免填充开销\n)\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s14",
+        "title": "多进程预取与性能陷阱",
+        "kind": "bullets",
+        "h": "多进程预取与性能陷阱",
+        "sub": "",
+        "body": "### 多进程预取与性能陷阱\n\n**概念解释**：`num_workers > 0` 会启动多个子进程并行读取数据，是 DataLoader 性能优化的关键。但有几个常见陷阱需要注意：\n\n- **GIL 锁**：Python 的 GIL 限制了多线程的并行计算，但 I/O 操作（读写磁盘、网络请求）释放 GIL，因此 DataLoader 的多进程策略能有效绕过 GIL 限制，实现真正的并行。\n- **共享状态 vs 独立状态**：每个 worker 进程有独立的 Python 解释器，Dataset 实例会被复制。保持 Dataset 无状态（不在 `__init__` 中缓存大量数据）避免内存翻倍。\n- **Worker 崩溃恢复**：某 worker 进程崩溃时 DataLoader 会静默卡住，需要设置 `worker_init_fn` 来捕获异常并打印日志。\n\n**易错点**：最常见的性能问题是数据加载速度跟不上 GPU 计算速度——即 DataLoader 成为「瓶颈」。表现为 GPU 利用率周期性下降（每个 epoch 开始时需要预取数据）。解决方案：增加 `num_workers`、启用 `pin_memory`、使用 `persistent_workers`；如果数据量不大，预先将数据全部加载到 GPU 或使用 `torch.inference_mode()` 避免重复数据传输。对于超大语料（TB 级别），内存映射 + 多进程是标准方案。",
+        "prompt": "### 多进程预取与性能陷阱\n\n**概念解释**：`num_workers > 0` 会启动多个子进程并行读取数据，是 DataLoader 性能优化的关键。但有几个常见陷阱需要注意：\n\n- **GIL 锁**：Python 的 GIL 限制了多线程的并行计算，但 I/O 操作（读写磁盘、网络请求）释放 GIL，因此 DataLoader 的多进程策略能有效绕过 GIL 限制，实现真正的并行。\n- **共享状态 vs 独立状态**：每个 worker 进程有独立的 Python 解释器，Dataset 实例会被复制。保持 Dataset 无状态（不在 `__init__` 中缓存大量数据）避免内存翻倍。\n- **Worker 崩溃恢复**：某 worker 进程崩溃时 DataLoader 会静默卡住，需要设置 `worker_init_fn` 来捕获异常并打印日志。\n\n**易错点**：最常见的性能问题是数据加载速度跟不上 GPU 计算速度——即 DataLoader 成为「瓶颈」。表现为 GPU 利用率周期性下降（每个 epoch 开始时需要预取数据）。解决方案：增加 `num_workers`、启用 `pin_memory`、使用 `persistent_workers`；如果数据量不大，预先将数据全部加载到 GPU 或使用 `torch.inference_mode()` 避免重复数据传输。对于超大语料（TB 级别），内存映射 + 多进程是标准方案。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s15",
+        "title": "进阶路标：BPE 的词汇表大小选择有系统的信息论依据，可参考《Neural Ma",
+        "kind": "title-body",
+        "h": "进阶路标：BPE 的词汇表大小选择有系统的信息论依据，可参考《Neural Ma",
+        "sub": "",
+        "body": "> **进阶路标**：BPE 的词汇表大小选择有系统的信息论依据，可参考《Neural Machine Translation of Rare Words with Subword Units》（Sennrich et al., 2016）。多语言 Tokenizer 训练推荐阅读 SentencePiece 论文和 tokenizers 库文档。数据工程更深入的话题（去重质量评估、数据来源追溯、清洗流水线可复现性）可参考 OpenWebText、The Pile 等公开数据集的技术报告。",
+        "prompt": "> **进阶路标**：BPE 的词汇表大小选择有系统的信息论依据，可参考《Neural Machine Translation of Rare Words with Subword Units》（Sennrich et al., 2016）。多语言 Tokenizer 训练推荐阅读 SentencePiece 论文和 tokenizers 库文档。数据工程更深入的话题（去重质量评估、数据来源追溯、清洗流水线可复现性）可参考 OpenWebText、The Pile 等公开数据集的技术报告。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s16",
+        "title": "Q&A",
+        "kind": "cover",
+        "h": "Q&A",
+        "sub": "第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "body": "Q&A\n\n第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "prompt": "Q&A\n\n第 3 课 · 数据工程：语料清洗、Tokenizer 与数据加载",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      }
+    ],
+    "c4": [
+      {
+        "id": "s1",
+        "title": "第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "kind": "cover",
+        "h": "第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "sub": "从零到一构建大语言模型：代码驱动的LLM实战课",
+        "body": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "prompt": "从零到一构建大语言模型：代码驱动的LLM实战课\n\n第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s2",
+        "title": "4.1 多头注意力：并行计算与表达能力提升",
+        "kind": "code",
+        "h": "4.1 多头注意力：并行计算与表达能力提升",
+        "sub": "",
+        "body": "## 4.1 多头注意力：并行计算与表达能力提升\n\n### 概念解释\n\n在上一课中，我们了解了自注意力机制的基本原理：每个 Token 通过 Query、Key、Value 三个向量，计算与其他所有 Token 的相关性分数，然后聚合信息。但仔细思考会发现一个问题——**单一的注意力头只能捕捉一种类型的相关性**。\n\n举例来说，在句子\"The cat sat on the mat\"中，一个注意力头可能关注\"cat\"和\"sat\"之间的主谓关系，另一个注意力头可能关注\"on\"和\"mat\"之间的介词-宾语关系。如果只有一个注意力头，我们就只能用同一个权重矩阵去捕捉所有这些不同的语义关系。\n\n**多头注意力（Multi-Head Attention）** 的核心思想很简单：**将 Query、Key、Value 分别投影到多个低维子空间，在每个子空间独立计算注意力，然后将结果拼接起来**。这样每个头可以专注于学习不同类型的依赖关系。\n\n数学上，假设我们有 $h$ 个注意力头，隐藏维度为 $d_{model}$，则每个头的维度为 $d_k = d_v = d_{model} / h$。计算过程为：\n\n```\nMultiHead(Q, K, V) = Concat(head_1, head_2, ..., head_h) · W_O\nwhere head_i = Attention(Q · W_Q^i, K · W_K^i, V · W_V^i)\n```",
+        "prompt": "## 4.1 多头注意力：并行计算与表达能力提升\n\n### 概念解释\n\n在上一课中，我们了解了自注意力机制的基本原理：每个 Token 通过 Query、Key、Value 三个向量，计算与其他所有 Token 的相关性分数，然后聚合信息。但仔细思考会发现一个问题——**单一的注意力头只能捕捉一种类型的相关性**。\n\n举例来说，在句子\"The cat sat on the mat\"中，一个注意力头可能关注\"cat\"和\"sat\"之间的主谓关系，另一个注意力头可能关注\"on\"和\"mat\"之间的介词-宾语关系。如果只有一个注意力头，我们就只能用同一个权重矩阵去捕捉所有这些不同的语义关系。\n\n**多头注意力（Multi-Head Attention）** 的核心思想很简单：**将 Query、Key、Value 分别投影到多个低维子空间，在每个子空间独立计算注意力，然后将结果拼接起来**。这样每个头可以专注于学习不同类型的依赖关系。\n\n数学上，假设我们有 $h$ 个注意力头，隐藏维度为 $d_{model}$，则每个头的维度为 $d_k = d_v = d_{model} / h$。计算过程为：\n\n```\nMultiHead(Q, K, V) = Concat(head_1, head_2, ..., head_h) · W_O\nwhere head_i = Attention(Q · W_Q^i, K · W_K^i, V · W_V^i)\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s3",
+        "title": "代码实现",
+        "kind": "code",
+        "h": "代码实现",
+        "sub": "",
+        "body": "### 代码实现\n\n```python\nimport torch\nimport torch.nn as nn\nimport torch.nn.functional as F\nimport math\n\nclass MultiHeadAttention(nn.Module):\n    \"\"\"\n    多头自注意力机制实现\n    \n    参数:\n        d_model: 模型隐藏层维度\n        num_heads: 注意力头数量\n    \"\"\"\n    def __init__(self, d_model, num_heads):\n        super().__init__()\n        assert d_model % num_heads == 0, \"d_model 必须能被 num_heads 整除\"\n        \n        self.d_model = d_model\n        self.num_heads = num_heads\n        self.d_k = d_model // num_heads  # 每个头的维度\n        \n        # 线性投影层：d_model -> d_model（所有头共享）\n        self.W_q = nn.Linear(d_model, d_model)\n        self.W_k = nn.Linear(d_model, d_model)\n        self.W_v = nn.Linear(d_model, d_model)\n        self.W_o = nn.Linear(d_model, d_model)\n    \n    def split_heads(self, x, batch_size):\n        \"\"\"\n        将隐藏维度分割成多个头\n        输入形状: (batch_size, seq_len, d_model)\n        输出形状: (batch_size, num_heads, seq_len, d_k)\n        \"\"\"\n        x = x.view(batch_size, -1, self.num_heads, self.d_k)\n        return x.permute(0, 2, 1, 3)  # 调整维度顺序\n    \n    def forward(self, query, key, value, mask=None):\n        batch_size = query.size(0)\n        \n        # 1. 线性投影\n        Q = self.W_q(query)  # (batch, seq_len, d_model)\n        K = self.W_k(key)\n        V = self.W_v(value)\n        \n        # 2. 分割成多个头\n        Q = self.split_heads(Q, batch_size)  # (batch, heads, seq_len, d_k)\n        K = self.split_heads(K, batch_size)\n        V = self.split_heads(V, batch_size)\n        \n        # 3. 缩放点积注意力\n        # K 转置: (batch, heads, d_k, seq_len)\n        scores = torch.matmul(Q, K.transpose(-2, -1)) / math.sqrt(self.d_k)\n        \n        # 4. 应用掩码（因果掩码或填充掩码）\n        if mask is not None:\n            scores = scores.masked_fill(mask == 0, float('-inf'))\n        \n        # 5. Softmax 获取注意力权重\n        attention_weights = F.softmax(scores, dim=-1)\n        \n        # 6. 加权求和\n        attention_output = torch.matmul(attention_weights, V)  # (batch, heads, seq_len, d_k)\n        \n        # 7. 合并多头: (batch, heads, seq_len, d_k) -> (batch, seq_len, d_model)\n        attention_output = attention_output.permute(0, 2, 1, 3).contiguous()\n        attention_output = attention_output.view(batch_size, -1, self.d_model)\n        \n        # 8. 最终线性投影\n        output = self.W_o(attention_output)\n        \n        return output, attention_weights\n```",
+        "prompt": "### 代码实现\n\n```python\nimport torch\nimport torch.nn as nn\nimport torch.nn.functional as F\nimport math\n\nclass MultiHeadAttention(nn.Module):\n    \"\"\"\n    多头自注意力机制实现\n    \n    参数:\n        d_model: 模型隐藏层维度\n        num_heads: 注意力头数量\n    \"\"\"\n    def __init__(self, d_model, num_heads):\n        super().__init__()\n        assert d_model % num_heads == 0, \"d_model 必须能被 num_heads 整除\"\n        \n        self.d_model = d_model\n        self.num_heads = num_heads\n        self.d_k = d_model // num_heads  # 每个头的维度\n        \n        # 线性投影层：d_model -> d_model（所有头共享）\n        self.W_q = nn.Linear(d_model, d_model)\n        self.W_k = nn.Linear(d_model, d_model)\n        self.W_v = nn.Linear(d_model, d_model)\n        self.W_o = nn.Linear(d_model, d_model)\n    \n    def split_heads(self, x, batch_size):\n        \"\"\"\n        将隐藏维度分割成多个头\n        输入形状: (batch_size, seq_len, d_model)\n        输出形状: (batch_size, num_heads, seq_len, d_k)\n        \"\"\"\n        x = x.view(batch_size, -1, self.num_heads, self.d_k)\n        return x.permute(0, 2, 1, 3)  # 调整维度顺序\n    \n    def forward(self, query, key, value, mask=None):\n        batch_size = query.size(0)\n        \n        # 1. 线性投影\n        Q = self.W_q(query)  # (batch, seq_len, d_model)\n        K = self.W_k(key)\n        V = self.W_v(value)\n        \n        # 2. 分割成多个头\n        Q = self.split_heads(Q, batch_size)  # (batch, heads, seq_len, d_k)\n        K = self.split_heads(K, batch_size)\n        V = self.split_heads(V, batch_size)\n        \n        # 3. 缩放点积注意力\n        # K 转置: (batch, heads, d_k, seq_len)\n        scores = torch.matmul(Q, K.transpose(-2, -1)) / math.sqrt(self.d_k)\n        \n        # 4. 应用掩码（因果掩码或填充掩码）\n        if mask is not None:\n            scores = scores.masked_fill(mask == 0, float('-inf'))\n        \n        # 5. Softmax 获取注意力权重\n        attention_weights = F.softmax(scores, dim=-1)\n        \n        # 6. 加权求和\n        attention_output = torch.matmul(attention_weights, V)  # (batch, heads, seq_len, d_k)\n        \n        # 7. 合并多头: (batch, heads, seq_len, d_k) -> (batch, seq_len, d_model)\n        attention_output = attention_output.permute(0, 2, 1, 3).contiguous()\n        attention_output = attention_output.view(batch_size, -1, self.d_model)\n        \n        # 8. 最终线性投影\n        output = self.W_o(attention_output)\n        \n        return output, attention_weights\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s4",
+        "title": "多头 vs 单头的表达能力对比",
+        "kind": "code",
+        "h": "多头 vs 单头的表达能力对比",
+        "sub": "",
+        "body": "### 多头 vs 单头的表达能力对比\n\n```python\n# 对比实验：观察不同头数对模型表征的影响\ndef compare_attention_patterns():\n    \"\"\"\n    演示多头注意力如何捕获不同类型的关系\n    \"\"\"\n    d_model = 64\n    num_heads = 8\n    seq_len = 10\n    batch_size = 1\n    \n    # 创建示例输入\n    x = torch.randn(batch_size, seq_len, d_model)\n    \n    # 单头注意力\n    single_head = MultiHeadAttention(d_model, num_heads=1)\n    # 多头注意力\n    multi_head = MultiHeadAttention(d_model, num_heads=num_heads)\n    \n    _, single_attn = single_head(x, x, x)\n    _, multi_attn = multi_head(x, x, x)\n    \n    print(f\"单头注意力权重形状: {single_attn.shape}\")  # (1, 1, 10, 10)\n    print(f\"多头注意力权重形状: {multi_attn.shape}\")   # (1, 8, 10, 10)\n    \n    # 多头注意力的优势：\n    # 1. 每个头可以学习不同的注意力模式\n    # 2. 计算并行度高，不增加参数量（相比单头扩维）\n    # 3. 稳定的梯度流动\n```",
+        "prompt": "### 多头 vs 单头的表达能力对比\n\n```python\n# 对比实验：观察不同头数对模型表征的影响\ndef compare_attention_patterns():\n    \"\"\"\n    演示多头注意力如何捕获不同类型的关系\n    \"\"\"\n    d_model = 64\n    num_heads = 8\n    seq_len = 10\n    batch_size = 1\n    \n    # 创建示例输入\n    x = torch.randn(batch_size, seq_len, d_model)\n    \n    # 单头注意力\n    single_head = MultiHeadAttention(d_model, num_heads=1)\n    # 多头注意力\n    multi_head = MultiHeadAttention(d_model, num_heads=num_heads)\n    \n    _, single_attn = single_head(x, x, x)\n    _, multi_attn = multi_head(x, x, x)\n    \n    print(f\"单头注意力权重形状: {single_attn.shape}\")  # (1, 1, 10, 10)\n    print(f\"多头注意力权重形状: {multi_attn.shape}\")   # (1, 8, 10, 10)\n    \n    # 多头注意力的优势：\n    # 1. 每个头可以学习不同的注意力模式\n    # 2. 计算并行度高，不增加参数量（相比单头扩维）\n    # 3. 稳定的梯度流动\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s5",
+        "title": "易错点",
+        "kind": "code",
+        "h": "易错点",
+        "sub": "",
+        "body": "### 易错点\n\n**陷阱一：头数设置不当导致信息丢失。** 如果 `d_model` 不能被 `num_heads` 整除，会抛出异常。更重要的是，如果 `d_k` 设置过小（如 `d_k = 1`），每个头的表达能力会严重不足，模型难以学习有意义的注意力模式。\n\n**陷阱二：混淆多头与多层。** 多头是在同一层并行计算多个注意力，而多Encoder/Decoder层是堆叠多个注意力层。两者可以叠加使用——实际应用中，我们通常既有多个头，也有多个层。\n\n**陷阱三：忘记残差连接。** 在实际 Transformer 架构中，多头注意力的输出通常会经过残差连接（Add）和层归一化（Norm）。如果忘记这一点，梯度流动会受影响，训练会变得困难。\n\n---\n\n## 4.2 因果掩码：防止信息泄漏的下三角设计\n\n### 概念解释\n\n在训练自回归语言模型时，我们需要预测下一个 Token。假设我们要预测句子\"The cat sat on the mat\"的第 5 个 Token \"on\"，理论上模型只能看到前 4 个 Token（\"The cat sat\"），而不能偷看第 5 个及之后的 Token。\n\n**因果掩码（Causal Mask）** 确保了这种\"未来信息不可见\"的约束。它的核心是一个下三角矩阵：\n\n```\n位置:     0    1    2    3    4    5\nToken:   The  cat  sat  on   the  mat\n位置 0:   1    0    0    0    0    0    ← 预测第0个词，只能看到自己\n位置 1:   1    1    0    0    0    0    ← 预测第1个词，看到位置0和1\n位置 2:   1    1    1    0    0    0    ← 预测第2个词，看到位置0、1、2\n位置 3:   1    1    1    1    0    0    ← 预测第3个词，看到位置0、1、2、3\n...\n```\n\n在代码中，我们用 `1` 表示\"可以attend to\"，`0` 或 `-inf` 表示\"不能attend\"。",
+        "prompt": "### 易错点\n\n**陷阱一：头数设置不当导致信息丢失。** 如果 `d_model` 不能被 `num_heads` 整除，会抛出异常。更重要的是，如果 `d_k` 设置过小（如 `d_k = 1`），每个头的表达能力会严重不足，模型难以学习有意义的注意力模式。\n\n**陷阱二：混淆多头与多层。** 多头是在同一层并行计算多个注意力，而多Encoder/Decoder层是堆叠多个注意力层。两者可以叠加使用——实际应用中，我们通常既有多个头，也有多个层。\n\n**陷阱三：忘记残差连接。** 在实际 Transformer 架构中，多头注意力的输出通常会经过残差连接（Add）和层归一化（Norm）。如果忘记这一点，梯度流动会受影响，训练会变得困难。\n\n---\n\n## 4.2 因果掩码：防止信息泄漏的下三角设计\n\n### 概念解释\n\n在训练自回归语言模型时，我们需要预测下一个 Token。假设我们要预测句子\"The cat sat on the mat\"的第 5 个 Token \"on\"，理论上模型只能看到前 4 个 Token（\"The cat sat\"），而不能偷看第 5 个及之后的 Token。\n\n**因果掩码（Causal Mask）** 确保了这种\"未来信息不可见\"的约束。它的核心是一个下三角矩阵：\n\n```\n位置:     0    1    2    3    4    5\nToken:   The  cat  sat  on   the  mat\n位置 0:   1    0    0    0    0    0    ← 预测第0个词，只能看到自己\n位置 1:   1    1    0    0    0    0    ← 预测第1个词，看到位置0和1\n位置 2:   1    1    1    0    0    0    ← 预测第2个词，看到位置0、1、2\n位置 3:   1    1    1    1    0    0    ← 预测第3个词，看到位置0、1、2、3\n...\n```\n\n在代码中，我们用 `1` 表示\"可以attend to\"，`0` 或 `-inf` 表示\"不能attend\"。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s6",
+        "title": "代码实现",
+        "kind": "code",
+        "h": "代码实现",
+        "sub": "",
+        "body": "### 代码实现\n\n```python\ndef create_causal_mask(seq_len, device='cpu'):\n    \"\"\"\n    创建因果掩码（上三角为负无穷，下三角为1）\n    \n    返回形状: (seq_len, seq_len)\n    \"\"\"\n    # 创建一个上三角矩阵，对角线以上为1（要掩码的位置）\n    mask = torch.triu(torch.ones(seq_len, seq_len, device=device), diagonal=1)\n    \n    # 将要掩码的位置设为负无穷\n    mask = mask.masked_fill(mask == 1, float('-inf'))\n    \n    return mask\n\ndef create_causal_mask_optimized(seq_len, device='cpu'):\n    \"\"\"\n    更高效的因果掩码创建方式（无需生成完整矩阵）\n    适用于超长序列\n    \"\"\"\n    # 创建一个下三角矩阵（不含对角线）\n    # 位置 (i, j) 如果 j <= i 则为0（可见），否则为-inf（不可见）\n    mask = torch.triu(torch.ones(seq_len, seq_len, device=device), diagonal=1).bool()\n    return mask\n\nclass CausalSelfAttention(nn.Module):\n    \"\"\"\n    带因果掩码的自注意力层（Decoder 中使用）\n    \"\"\"\n    def __init__(self, d_model, num_heads, max_seq_len=512):\n        super().__init__()\n        self.attn = MultiHeadAttention(d_model, num_heads)\n        self.max_seq_len = max_seq_len\n        \n        # 预计算并缓存因果掩码（避免每次前向传播都重新计算）\n        self.register_buffer(\n            'causal_mask', \n            create_causal_mask(max_seq_len)\n        )\n    \n    def forward(self, x):\n        batch_size, seq_len, _ = x.shape\n        \n        # 创建因果掩码（动态长度）\n        if seq_len <= self.max_seq_len:\n            # 使用预计算的掩码\n            causal_mask = self.causal_mask[:seq_len, :seq_len]\n        else:\n            # 序列超过预计算长度，重新生成\n            causal_mask = create_causal_mask(seq_len, x.device)\n        \n        # 添加批次维度并广播\n        causal_mask = causal_mask.unsqueeze(0).unsqueeze(0)  # (1, 1, seq_len, seq_len)\n        \n        output, attn_weights = self.attn(x, x, x, mask=causal_mask)\n        return output, attn_weights\n```",
+        "prompt": "### 代码实现\n\n```python\ndef create_causal_mask(seq_len, device='cpu'):\n    \"\"\"\n    创建因果掩码（上三角为负无穷，下三角为1）\n    \n    返回形状: (seq_len, seq_len)\n    \"\"\"\n    # 创建一个上三角矩阵，对角线以上为1（要掩码的位置）\n    mask = torch.triu(torch.ones(seq_len, seq_len, device=device), diagonal=1)\n    \n    # 将要掩码的位置设为负无穷\n    mask = mask.masked_fill(mask == 1, float('-inf'))\n    \n    return mask\n\ndef create_causal_mask_optimized(seq_len, device='cpu'):\n    \"\"\"\n    更高效的因果掩码创建方式（无需生成完整矩阵）\n    适用于超长序列\n    \"\"\"\n    # 创建一个下三角矩阵（不含对角线）\n    # 位置 (i, j) 如果 j <= i 则为0（可见），否则为-inf（不可见）\n    mask = torch.triu(torch.ones(seq_len, seq_len, device=device), diagonal=1).bool()\n    return mask\n\nclass CausalSelfAttention(nn.Module):\n    \"\"\"\n    带因果掩码的自注意力层（Decoder 中使用）\n    \"\"\"\n    def __init__(self, d_model, num_heads, max_seq_len=512):\n        super().__init__()\n        self.attn = MultiHeadAttention(d_model, num_heads)\n        self.max_seq_len = max_seq_len\n        \n        # 预计算并缓存因果掩码（避免每次前向传播都重新计算）\n        self.register_buffer(\n            'causal_mask', \n            create_causal_mask(max_seq_len)\n        )\n    \n    def forward(self, x):\n        batch_size, seq_len, _ = x.shape\n        \n        # 创建因果掩码（动态长度）\n        if seq_len <= self.max_seq_len:\n            # 使用预计算的掩码\n            causal_mask = self.causal_mask[:seq_len, :seq_len]\n        else:\n            # 序列超过预计算长度，重新生成\n            causal_mask = create_causal_mask(seq_len, x.device)\n        \n        # 添加批次维度并广播\n        causal_mask = causal_mask.unsqueeze(0).unsqueeze(0)  # (1, 1, seq_len, seq_len)\n        \n        output, attn_weights = self.attn(x, x, x, mask=causal_mask)\n        return output, attn_weights\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s7",
+        "title": "动态序列长度的掩码处理",
+        "kind": "code",
+        "h": "动态序列长度的掩码处理",
+        "sub": "",
+        "body": "### 动态序列长度的掩码处理\n\n```python\ndef dynamic_mask_example():\n    \"\"\"\n    演示如何处理不同长度的序列\n    \"\"\"\n    # 批次中的序列长度可能不同\n    batch_seq_lens = [12, 8, 15]  # 三个样本的序列长度\n    \n    for seq_len in batch_seq_lens:\n        mask = create_causal_mask(seq_len)\n        print(f\"序列长度 {seq_len}:\")\n        print(mask[:5, :5])  # 只打印前5x5部分\n        print()\n```\n\n### 易错点\n\n**陷阱一：因果掩码与填充掩码混淆。** 因果掩码（`causal_mask`）防止看到未来 Token，而填充掩码（`padding_mask`）用于忽略输入中的 padding 位置。两者需要分别计算，然后合并使用。常见做法是 `final_mask = causal_mask & padding_mask`。\n\n**陷阱二：在 Encoder 中错误使用因果掩码。** Encoder 的自注意力应该看到完整的输入序列，不需要因果掩码。因果掩码只用于 Decoder 或语言模型的训练阶段。\n\n**陷阱三：推理时忽略掩码的正确索引。** 在自回归生成时，我们需要逐步生成 Token。每次生成新 Token 时，要确保之前的因果掩码仍然有效。如果使用 KV Cache（键值缓存），掩码的处理会略有不同，需要特别小心。\n\n---\n\n## 4.3 绝对位置编码：Sinusoidal 编码的数学直觉\n\n### 概念解释\n\n自注意力机制本身是**位置无关**的——它将输入序列视为一个集合，无论 Token 出现在哪个位置，计算方式都完全相同。但语言是高度依赖顺序的，\"狗咬人\"和\"人咬狗\"的含义完全不同。\n\n**绝对位置编码（Absolute Position Encoding）** 通过向输入嵌入添加位置信息来解决这个问题。Transformer 原论文使用了正弦/余弦位置编码：\n\n$$PE_{(pos, 2i)} = \\sin\\left(\\frac{pos}{10000^{2i/d_{model}}}\\right)$$\n\n$$PE_{(pos, 2i+1)} = \\cos\\left(\\frac{pos}{10000^{2i/d_{model}}}\\right)$$\n\n**为什么选择正弦和余弦函数？**\n\n1. **周期性与不同频率**：不同的维度 $i$ 对应不同的频率（由 $10000^{2i/d}$ 控制）。低维度 $i$ 对应高频变化，高维度 $i$ 对应低频（甚至全局）变化。\n\n2. **任意位置的外推**：正余弦函数的周期性使得我们可以计算任意位置的位置编码，不受训练时最大长度的限制。\n\n3. **相对位置的线性关系**：\n   $$\\sin(A - B) = \\sin A \\cos B - \\cos A \\sin B$$\n   这意味着 $PE_{pos}$ 和 $PE_{pos+k}$ 之间存在可以通过线性变换转换的关系，模型更容易学习相对位置信息。",
+        "prompt": "### 动态序列长度的掩码处理\n\n```python\ndef dynamic_mask_example():\n    \"\"\"\n    演示如何处理不同长度的序列\n    \"\"\"\n    # 批次中的序列长度可能不同\n    batch_seq_lens = [12, 8, 15]  # 三个样本的序列长度\n    \n    for seq_len in batch_seq_lens:\n        mask = create_causal_mask(seq_len)\n        print(f\"序列长度 {seq_len}:\")\n        print(mask[:5, :5])  # 只打印前5x5部分\n        print()\n```\n\n### 易错点\n\n**陷阱一：因果掩码与填充掩码混淆。** 因果掩码（`causal_mask`）防止看到未来 Token，而填充掩码（`padding_mask`）用于忽略输入中的 padding 位置。两者需要分别计算，然后合并使用。常见做法是 `final_mask = causal_mask & padding_mask`。\n\n**陷阱二：在 Encoder 中错误使用因果掩码。** Encoder 的自注意力应该看到完整的输入序列，不需要因果掩码。因果掩码只用于 Decoder 或语言模型的训练阶段。\n\n**陷阱三：推理时忽略掩码的正确索引。** 在自回归生成时，我们需要逐步生成 Token。每次生成新 Token 时，要确保之前的因果掩码仍然有效。如果使用 KV Cache（键值缓存），掩码的处理会略有不同，需要特别小心。\n\n---\n\n## 4.3 绝对位置编码：Sinusoidal 编码的数学直觉\n\n### 概念解释\n\n自注意力机制本身是**位置无关**的——它将输入序列视为一个集合，无论 Token 出现在哪个位置，计算方式都完全相同。但语言是高度依赖顺序的，\"狗咬人\"和\"人咬狗\"的含义完全不同。\n\n**绝对位置编码（Absolute Position Encoding）** 通过向输入嵌入添加位置信息来解决这个问题。Transformer 原论文使用了正弦/余弦位置编码：\n\n$$PE_{(pos, 2i)} = \\sin\\left(\\frac{pos}{10000^{2i/d_{model}}}\\right)$$\n\n$$PE_{(pos, 2i+1)} = \\cos\\left(\\frac{pos}{10000^{2i/d_{model}}}\\right)$$\n\n**为什么选择正弦和余弦函数？**\n\n1. **周期性与不同频率**：不同的维度 $i$ 对应不同的频率（由 $10000^{2i/d}$ 控制）。低维度 $i$ 对应高频变化，高维度 $i$ 对应低频（甚至全局）变化。\n\n2. **任意位置的外推**：正余弦函数的周期性使得我们可以计算任意位置的位置编码，不受训练时最大长度的限制。\n\n3. **相对位置的线性关系**：\n   $$\\sin(A - B) = \\sin A \\cos B - \\cos A \\sin B$$\n   这意味着 $PE_{pos}$ 和 $PE_{pos+k}$ 之间存在可以通过线性变换转换的关系，模型更容易学习相对位置信息。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s8",
+        "title": "代码实现",
+        "kind": "code",
+        "h": "代码实现",
+        "sub": "",
+        "body": "### 代码实现\n\n```python\nclass SinusoidalPositionEncoding(nn.Module):\n    \"\"\"\n    正弦/余弦位置编码\n    \n    特点：\n    - 每个位置都有一个唯一的位置向量\n    - 不同维度使用不同频率的正弦/余弦函数\n    - 可以处理任意长度的序列（数学上）\n    \"\"\"\n    def __init__(self, d_model, max_len=5000):\n        super().__init__()\n        \n        # 创建位置编码矩阵\n        # 形状: (max_len, d_model)\n        pe = torch.zeros(max_len, d_model)\n        \n        # 位置索引: (max_len, 1)\n        position = torch.arange(0, max_len, dtype=torch.float).unsqueeze(1)\n        \n        # 计算除数项: 10000^(2i/d_model)\n        div_term = torch.exp(\n            torch.arange(0, d_model, 2, dtype=torch.float) * \n            (-math.log(10000.0) / d_model)\n        )\n        \n        # 偶数维度使用 sin，奇数维度使用 cos\n        pe[:, 0::2] = torch.sin(position * div_term)\n        pe[:, 1::2] = torch.cos(position * div_term)\n        \n        # 注册为 buffer（不作为模型参数，但会随模型保存/加载）\n        self.register_buffer('pe', pe)\n    \n    def forward(self, x):\n        \"\"\"\n        x: (batch_size, seq_len, d_model)\n        返回: 添加了位置编码的嵌入\n        \"\"\"\n        seq_len = x.size(1)\n        # 添加位置编码：直接相加\n        return x + self.pe[:seq_len, :]\n```\n\n### 可学习的绝对位置编码\n\n```python\nclass LearnedPositionEncoding(nn.Module):\n    \"\"\"\n    可学习的位置编码（BERT 等模型使用）\n    \n    与 Sinusoidal 的区别：\n    - 位置编码作为可学习的参数\n    - 理论上有更强的表达能力\n    - 但缺乏外推能力\n    \"\"\"\n    def __init__(self, d_model, max_len=5000):\n        super().__init__()\n        self.position_embeddings = nn.Embedding(max_len, d_model)\n        \n        # 初始化位置编码\n        nn.init.trunc_normal_(self.position_embeddings.weight, std=0.02)\n    \n    def forward(self, x):\n        \"\"\"\n        x: (batch_size, seq_len, d_model)\n        \"\"\"\n        batch_size, seq_len, _ = x.size(0), x.size(1), x.size(2)\n        \n        # 创建位置索引 [0, 1, 2, ..., seq_len-1]\n        position_ids = torch.arange(seq_len, device=x.device).unsqueeze(0).expand(batch_size, -1)\n        \n        # 获取位置嵌入并相加\n        position_embeddings = self.position_embeddings(position_ids)\n        return x + position_embeddings\n```\n\n### 易错点\n\n**陷阱一：位置编码维度与模型维度不匹配。** 确保 `SinusoidalPositionEncoding` 的 `d_model` 与输入嵌入维度完全一致，否则相加操作会失败。\n\n**陷阱二：忘记将位置编码注册为 buffer。** 如果不使用 `register_buffer`，位置编码不会随模型移动到正确的设备（如 GPU），导致运行时错误。\n\n**陷阱三：可学习位置编码的外推问题。** 如果训练时最大序列长度为 512，使用可学习位置编码时，无法处理超过 512 长度的序列（索引超出范围）。而 Sinusoidal 编码理论上可以处理任意长度。\n\n---\n\n## 4.4 相对位置编码：RoPE 旋转编码的优雅设计\n\n### 概念解释\n\n绝对位置编码有一个明显的局限性：**它编码的是\"Token 在序列中的绝对位置\"，而不是\"Token 之间的距离\"**。然而，在许多语言任务中，Token 之间的相对距离往往比绝对位置更重要。例如，在\"The very very very big dog\"中，三个\"very\"与\"big\"的关系是等价的——它们都是\"big\"的修饰语，距离分别是 3、2、1。\n\n**相对位置编码（Relative Position Encoding）** 直接建模 Token 之间的相对距离。**RoPE（Rotary Position Embedding，旋转位置编码）** 是近年来非常流行的相对位置编码方法，被 LLaMA、GLM 等主流大模型采用。\n\n**RoPE 的核心思想**是：**将位置信息编码为旋转矩阵，在计算注意力时显式地融入相对位置**。\n\n对于二维子空间，RoPE 的旋转矩阵为：\n\n$$\\mathbf{R}_\\theta^m = \\begin{bmatrix} \\cos(m\\theta) & -\\sin(m\\theta) \\\\ \\sin(m\\theta) & \\cos(m\\theta) \\end{bmatrix}$$\n\n对于 $d$ 维空间，RoPE 将向量两两分组，每组应用不同频率的旋转。\n\n**为什么 RoPE 有效？**\n\n1. **位置编码与 Query/Key 融合**：通过旋转操作，位置信息直接融入了注意力分数的计算中，使得注意力分数天然包含相对位置信息。\n\n2. **远程衰减特性**：两个 Token 之间的距离越远，其注意力分数越低（远程衰减），这符合语言的直觉——相近的词往往更有关系。\n\n3. **高效计算**：旋转操作可以通过矩阵乘法高效实现，且不需要额外的位置嵌入参数。",
+        "prompt": "### 代码实现\n\n```python\nclass SinusoidalPositionEncoding(nn.Module):\n    \"\"\"\n    正弦/余弦位置编码\n    \n    特点：\n    - 每个位置都有一个唯一的位置向量\n    - 不同维度使用不同频率的正弦/余弦函数\n    - 可以处理任意长度的序列（数学上）\n    \"\"\"\n    def __init__(self, d_model, max_len=5000):\n        super().__init__()\n        \n        # 创建位置编码矩阵\n        # 形状: (max_len, d_model)\n        pe = torch.zeros(max_len, d_model)\n        \n        # 位置索引: (max_len, 1)\n        position = torch.arange(0, max_len, dtype=torch.float).unsqueeze(1)\n        \n        # 计算除数项: 10000^(2i/d_model)\n        div_term = torch.exp(\n            torch.arange(0, d_model, 2, dtype=torch.float) * \n            (-math.log(10000.0) / d_model)\n        )\n        \n        # 偶数维度使用 sin，奇数维度使用 cos\n        pe[:, 0::2] = torch.sin(position * div_term)\n        pe[:, 1::2] = torch.cos(position * div_term)\n        \n        # 注册为 buffer（不作为模型参数，但会随模型保存/加载）\n        self.register_buffer('pe', pe)\n    \n    def forward(self, x):\n        \"\"\"\n        x: (batch_size, seq_len, d_model)\n        返回: 添加了位置编码的嵌入\n        \"\"\"\n        seq_len = x.size(1)\n        # 添加位置编码：直接相加\n        return x + self.pe[:seq_len, :]\n```\n\n### 可学习的绝对位置编码\n\n```python\nclass LearnedPositionEncoding(nn.Module):\n    \"\"\"\n    可学习的位置编码（BERT 等模型使用）\n    \n    与 Sinusoidal 的区别：\n    - 位置编码作为可学习的参数\n    - 理论上有更强的表达能力\n    - 但缺乏外推能力\n    \"\"\"\n    def __init__(self, d_model, max_len=5000):\n        super().__init__()\n        self.position_embeddings = nn.Embedding(max_len, d_model)\n        \n        # 初始化位置编码\n        nn.init.trunc_normal_(self.position_embeddings.weight, std=0.02)\n    \n    def forward(self, x):\n        \"\"\"\n        x: (batch_size, seq_len, d_model)\n        \"\"\"\n        batch_size, seq_len, _ = x.size(0), x.size(1), x.size(2)\n        \n        # 创建位置索引 [0, 1, 2, ..., seq_len-1]\n        position_ids = torch.arange(seq_len, device=x.device).unsqueeze(0).expand(batch_size, -1)\n        \n        # 获取位置嵌入并相加\n        position_embeddings = self.position_embeddings(position_ids)\n        return x + position_embeddings\n```\n\n### 易错点\n\n**陷阱一：位置编码维度与模型维度不匹配。** 确保 `SinusoidalPositionEncoding` 的 `d_model` 与输入嵌入维度完全一致，否则相加操作会失败。\n\n**陷阱二：忘记将位置编码注册为 buffer。** 如果不使用 `register_buffer`，位置编码不会随模型移动到正确的设备（如 GPU），导致运行时错误。\n\n**陷阱三：可学习位置编码的外推问题。** 如果训练时最大序列长度为 512，使用可学习位置编码时，无法处理超过 512 长度的序列（索引超出范围）。而 Sinusoidal 编码理论上可以处理任意长度。\n\n---\n\n## 4.4 相对位置编码：RoPE 旋转编码的优雅设计\n\n### 概念解释\n\n绝对位置编码有一个明显的局限性：**它编码的是\"Token 在序列中的绝对位置\"，而不是\"Token 之间的距离\"**。然而，在许多语言任务中，Token 之间的相对距离往往比绝对位置更重要。例如，在\"The very very very big dog\"中，三个\"very\"与\"big\"的关系是等价的——它们都是\"big\"的修饰语，距离分别是 3、2、1。\n\n**相对位置编码（Relative Position Encoding）** 直接建模 Token 之间的相对距离。**RoPE（Rotary Position Embedding，旋转位置编码）** 是近年来非常流行的相对位置编码方法，被 LLaMA、GLM 等主流大模型采用。\n\n**RoPE 的核心思想**是：**将位置信息编码为旋转矩阵，在计算注意力时显式地融入相对位置**。\n\n对于二维子空间，RoPE 的旋转矩阵为：\n\n$$\\mathbf{R}_\\theta^m = \\begin{bmatrix} \\cos(m\\theta) & -\\sin(m\\theta) \\\\ \\sin(m\\theta) & \\cos(m\\theta) \\end{bmatrix}$$\n\n对于 $d$ 维空间，RoPE 将向量两两分组，每组应用不同频率的旋转。\n\n**为什么 RoPE 有效？**\n\n1. **位置编码与 Query/Key 融合**：通过旋转操作，位置信息直接融入了注意力分数的计算中，使得注意力分数天然包含相对位置信息。\n\n2. **远程衰减特性**：两个 Token 之间的距离越远，其注意力分数越低（远程衰减），这符合语言的直觉——相近的词往往更有关系。\n\n3. **高效计算**：旋转操作可以通过矩阵乘法高效实现，且不需要额外的位置嵌入参数。",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s9",
+        "title": "代码实现",
+        "kind": "code",
+        "h": "代码实现",
+        "sub": "",
+        "body": "### 代码实现\n\n```python\ndef precompute_freqs_cis(dim, end, theta=10000.0, device='cpu'):\n    \"\"\"\n    预计算旋转位置编码所需的频率\n    \n    参数:\n        dim: 嵌入维度（必须是偶数）\n        end: 最大序列长度\n        theta: 缩放因子，默认 10000\n    \"\"\"\n    # 计算频率: 1 / (theta^(2i/dim))\n    freqs = 1.0 / (theta ** (torch.arange(0, dim, 2, device=device).float() / dim))\n    \n    # 生成位置索引\n    t = torch.arange(end, device=device)\n    \n    # 外积得到位置-频率矩阵\n    freqs = torch.outer(t, freqs)  # (seq_len, dim/2)\n    \n    # 计算复数形式: e^(i*m*theta) = cos + i*sin\n    freqs_cis = torch.polar(torch.ones_like(freqs), freqs)  # 极坐标形式\n    \n    return freqs_cis\n\ndef rotate_half(x):\n    \"\"\"\n    将向量按维度分成两半，后一半取负后与前一半拼接\n    实现旋转效果\n    \"\"\"\n    # x: (..., dim)\n    x1 = x[..., :x.shape[-1] // 2]  # 前半部分\n    x2 = x[..., x.shape[-1] // 2:]  # 后半部分\n    return torch.cat([-x2, x1], dim=-1)\n\ndef apply_rotary_pos_emb(q, k, freqs_cis):\n    \"\"\"\n    将旋转位置编码应用到 Q 和 K\n    \n    参数:\n        q, k: (batch, num_heads, seq_len, head_dim)\n        freqs_cis: (seq_len, head_dim//2) 复数张量\n    \"\"\"\n    # reshape q, k 以便与复数相乘\n    # (batch, heads, seq_len, head_dim) -> (batch, heads, seq_len, head_dim/2, 2) -> 复数\n    batch_size, num_heads, seq_len, head_dim = q.shape\n    \n    # 将 freqs_cis 扩展到与 q, k 相同的形状\n    # freqs_cis: (seq_len, head_dim//2) -> (1, 1, seq_len, head_dim//2)\n    freqs_cis = freqs_cis[:seq_len].unsqueeze(0).unsqueeze(0)\n    \n    # reshape 为复数形式\n    q_complex = torch.view_as_complex(q.float().reshape(*q.shape[:-1], -1, 2))\n    k_complex = torch.view_as_complex(k.float().reshape(*k.shape[:-1], -1, 2))\n    \n    # 应用旋转\n    q_rotated = torch.view_as_real(q_complex * freqs_cis).flatten(-2)\n    k_rotated = torch.view_as_real(k_complex * freqs_cis).flatten(-2)\n    \n    return q_rotated.type_as(q), k_rotated.type_as(k)\n```",
+        "prompt": "### 代码实现\n\n```python\ndef precompute_freqs_cis(dim, end, theta=10000.0, device='cpu'):\n    \"\"\"\n    预计算旋转位置编码所需的频率\n    \n    参数:\n        dim: 嵌入维度（必须是偶数）\n        end: 最大序列长度\n        theta: 缩放因子，默认 10000\n    \"\"\"\n    # 计算频率: 1 / (theta^(2i/dim))\n    freqs = 1.0 / (theta ** (torch.arange(0, dim, 2, device=device).float() / dim))\n    \n    # 生成位置索引\n    t = torch.arange(end, device=device)\n    \n    # 外积得到位置-频率矩阵\n    freqs = torch.outer(t, freqs)  # (seq_len, dim/2)\n    \n    # 计算复数形式: e^(i*m*theta) = cos + i*sin\n    freqs_cis = torch.polar(torch.ones_like(freqs), freqs)  # 极坐标形式\n    \n    return freqs_cis\n\ndef rotate_half(x):\n    \"\"\"\n    将向量按维度分成两半，后一半取负后与前一半拼接\n    实现旋转效果\n    \"\"\"\n    # x: (..., dim)\n    x1 = x[..., :x.shape[-1] // 2]  # 前半部分\n    x2 = x[..., x.shape[-1] // 2:]  # 后半部分\n    return torch.cat([-x2, x1], dim=-1)\n\ndef apply_rotary_pos_emb(q, k, freqs_cis):\n    \"\"\"\n    将旋转位置编码应用到 Q 和 K\n    \n    参数:\n        q, k: (batch, num_heads, seq_len, head_dim)\n        freqs_cis: (seq_len, head_dim//2) 复数张量\n    \"\"\"\n    # reshape q, k 以便与复数相乘\n    # (batch, heads, seq_len, head_dim) -> (batch, heads, seq_len, head_dim/2, 2) -> 复数\n    batch_size, num_heads, seq_len, head_dim = q.shape\n    \n    # 将 freqs_cis 扩展到与 q, k 相同的形状\n    # freqs_cis: (seq_len, head_dim//2) -> (1, 1, seq_len, head_dim//2)\n    freqs_cis = freqs_cis[:seq_len].unsqueeze(0).unsqueeze(0)\n    \n    # reshape 为复数形式\n    q_complex = torch.view_as_complex(q.float().reshape(*q.shape[:-1], -1, 2))\n    k_complex = torch.view_as_complex(k.float().reshape(*k.shape[:-1], -1, 2))\n    \n    # 应用旋转\n    q_rotated = torch.view_as_real(q_complex * freqs_cis).flatten(-2)\n    k_rotated = torch.view_as_real(k_complex * freqs_cis).flatten(-2)\n    \n    return q_rotated.type_as(q), k_rotated.type_as(k)\n```",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      },
+      {
+        "id": "s10",
+        "title": "Q&A",
+        "kind": "cover",
+        "h": "Q&A",
+        "sub": "第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "body": "Q&A\n\n第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "prompt": "Q&A\n\n第 4 课 · 多头注意力、因果掩码与位置编码实现",
+        "script": "",
+        "imageStatus": "todo",
+        "imageFile": null,
+        "audioFile": null,
+        "imageWarning": null,
+        "promptApproved": false
+      }
+    ]
+  },
+  "updatedAtTs": 1779257608714,
+  "updatedAt": "刚刚",
+  "slideImageStyle": "面向大三的学生，科技感课堂图片",
+  "videos": {
+    "c1": {
+      "file": "lessons/lesson-01-c1/lesson-video.mp4",
+      "status": "ready",
+      "builtAt": 1779104448318
+    }
+  },
+  "publish": {},
+  "slideCountRange": "10-20",
+  "ownerId": "u_12dee887b491"
+}
